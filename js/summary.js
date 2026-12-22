@@ -119,7 +119,7 @@
       'Only companies with a new disclosure on the same basis are compared. Undisclosed amounts are not treated as zero, and sample changes are not read as industry growth.');
     summaryRow('Valuation',drill(A.stats.valuation.display+' · '+A.stats.valuation.count+' companies',A.stats.valuation.rows,'Public valuation sample'),
       drill(A.priorPeriod+' median: '+A.previous.valuation.display+' · '+A.previous.valuation.count+' companies',A.previous.valuation.rows,'Prior-year valuation sample'),
-      'The median moves with the sample and round timing. Media estimates and in-talks values keep their labels and are not investment returns.');
+      'The median uses the latest valuation of companies still independent at period end, observed within the prior 12 months; talks and rumors are excluded. It is not an investment return.');
     summaryRow('M&A and parties',drill(A.stats.acquisition.count+' announced deals',A.stats.acquisition.rows,'Acquisition announcements'),
       ctx.year==='all'?'Cumulative announcements since 2023':drill(A.priorPeriod+': '+A.previous.acquisition.count+' deals',A.previous.acquisition.rows,'Prior-year acquisition announcements'),
       A.buyers.length?'Buyers: '+A.buyers.length+'; disclosed value '+amount(A.stats.acquisition.rows)+'; signing and closing are listed separately in events.':'No recorded deals does not mean no deals in the industry.');

@@ -1,7 +1,7 @@
 /* Loads the dataset, then the map scripts in order. */
 (() => {
   'use strict';
-  const version = 'f8e5d7bb700b';
+  const version = '9534141f1069';
   const scripts = ["js/model.js", "js/summary.js", "js/navigation.js", "js/landscape.js", "js/app.js", "js/plural.js"];
   const content = document.getElementById('atlas-content');
   const load = src => new Promise((resolve, reject) => {

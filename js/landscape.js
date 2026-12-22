@@ -74,7 +74,7 @@
     const heading=make('div','landscape-heading'),title=make('div');title.append(make('div','eyebrow','AI INFRA / LANDSCAPE'),make('h2','','From usable compute to executable tasks and learning feedback'));
     const scope=make('span','landscape-scope',A.period+' · '+(ctx.country||'Global'));heading.append(title,scope);section.append(heading);
     const snapshot=make('div','landscape-snapshot');snapshot.append(btn(A.all.length+' companies / products','',()=>showCompanies(ctx)));
-    for(const [metric,label]of [['funding','Funding'],['revenue','ARR / revenue'],['valuation','Median valuation'],['acquisition','M&A']]){const value=A.stats[metric];const node=btn(label+' '+value.display,'',()=>openMetric(metric,ctx));if(metric==='revenue')node.append(make('small','','Median '+value.medianDisplay));snapshot.append(node);}section.append(snapshot);
+    for(const [metric,label]of [['funding','Funding'],['revenue','Median ARR / revenue'],['valuation','Median valuation'],['acquisition','M&A']]){const value=A.stats[metric];snapshot.append(btn(label+' '+(metric==='revenue'?value.medianDisplay:value.display),'',()=>openMetric(metric,ctx)));}section.append(snapshot);
     const signals=make('div','landscape-signals');
     if(A.capital&&A.stats.funding.low>0){const share=(A.capital.low/A.stats.funding.low*100).toLocaleString('zh-CN',{maximumFractionDigits:1});signals.append(btn('Capital flow: '+A.capital.name+' · share of disclosed funding in the sample (lower bound) '+share+'%','',()=>openMetric('funding',{...ctx,primary:A.capital.id,secondary:''})));}
     const control=A.layers.find(p=>p.id==='control');if(control.stats.acquisition.count)signals.append(btn('Control-plane consolidation: '+control.stats.acquisition.count+' deals announced or signed','',()=>openMetric('acquisition',control.ctx)));
@@ -104,7 +104,7 @@
       }
       layer.append(children);layers.append(layer);
     }
-    section.append(layers,make('p','landscape-footnote','Layers run from base resources → data and feedback → execution → development and control → application components. The adjacent ecosystem is listed separately: headline totals and capital flow exclude layer 08, because single rounds at foundation-model labs run to tens of billions of dollars and would swamp the infrastructure sample. The directory is current coverage; amounts are public observations up to the end of the selected year. Funding is counted by announcement date; lower-bound shares are not industry market share.'));
+    section.append(layers,make('p','landscape-footnote','Layers run from base resources → data and feedback → execution → development and control → application components. The adjacent ecosystem is listed separately: headline totals and capital flow exclude layer 08, because single rounds at foundation-model labs run to tens of billions of dollars and would swamp the infrastructure sample. The directory is current coverage; amounts are public observations up to the end of the selected year. Funding is counted by announcement date; the median valuation covers only companies still independent at period end, valued within the prior 12 months; lower-bound shares are not industry market share.'));
     root.append(section);
   }
   window.InfraLandscape={build,render,companySnapshot};

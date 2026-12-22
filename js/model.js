@@ -38,10 +38,13 @@
   const fullKey=ctx=>JSON.stringify([ctx.year||'all',selectionKey(ctx)]);
   function records(input={}){const ctx=context(input),key=selectionKey(ctx);if(cacheRecords.has(key))return cacheRecords.get(key);const terms=String(ctx.search||'').trim().split(/\s+/).map(normalize).filter(Boolean);const rows=companies.filter(r=>(!ctx.primary||r.primaryId===ctx.primary)&&(!ctx.secondary||r.secondaryId===ctx.secondary)&&(!ctx.country||(r.countries||[]).includes(ctx.country))&&terms.every(term=>searchIndex.get(r.id).includes(term)));cacheRecords.set(key,rows);return rows;}
   function yearEnd(ctx){const year=ctx.year==='all'?cutoff.slice(0,4):ctx.year;return Math.min(Number(year),Number(cutoff.slice(0,4)))===Number(cutoff.slice(0,4))?cutoff:year+'-12-31';}
+  const soldBy=(id,end)=>(eventsByCompany.get(id)||[]).some(e=>e.type==='acquisition'&&e.status==='completed'&&(!e.scope||e.scope==='company')&&orderDate({date:e.closedDate||e.completedBy||e.date})<=end);
   function metricRows(input={},metric){const ctx=context(input),key=metric+'|'+fullKey(ctx);if(cacheRows.has(key))return cacheRows.get(key);const ids=new Set(records(ctx).map(r=>r.id)),end=yearEnd(ctx),start=ctx.year==='all'?'2023-01-01':ctx.year+'-01-01';let rows=events.filter(e=>ids.has(e.companyId)&&orderDate(e)<=end);
     if(metric==='funding')rows=rows.filter(e=>e.type==='funding'&&e.countableFunding===true&&e.kind!=='funding_combined_rounds'&&interval(e)&&orderDate(e)>=start);
     else if(metric==='acquisition')rows=rows.filter(e=>e.type==='acquisition'&&orderDate(e)>=start);
     else if(metric==='revenue'||metric==='valuation'){
+      // A median of prices needs comparable prices: drop talks, marks older than 12 months and companies already sold.
+      if(metric==='valuation'){const floor=(Number(end.slice(0,4))-1)+end.slice(4);rows=rows.filter(e=>e.sourceBasis!=='negotiation'&&e.status!=='rumored'&&orderDate(e)>=floor&&!soldBy(e.companyId,end));}
       rows=rows.filter(e=>e.type===metric&&interval(e)&&(metric!=='revenue'||['ARR','annualized_revenue'].includes(e.kind)));
       const grouped=new Map();for(const e of rows){if(!grouped.has(e.companyId))grouped.set(e.companyId,[]);grouped.get(e.companyId).push(e);}
       rows=[...grouped.values()].map(list=>{const whole=list.filter(e=>!e.scope||e.scope==='company');return(whole.length?whole:list).sort(newest)[0];});

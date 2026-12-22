@@ -1,6 +1,6 @@
 {
- "snapshotDate": "2026-11-01",
- "generatedAt": "2026-11-13",
+ "snapshotDate": "2026-12-21",
+ "generatedAt": "2026-12-22",
  "taxonomy": [
   {
    "id": "compute",
@@ -716,15 +716,17 @@
    "secondaryName": "Databases and real-time state",
    "core": true,
    "entity": "Company",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Confluent Cloud; Streaming Agents / Confluent Intelligence",
    "problem": "Real-time data streams, context and event-driven agent workflows",
    "customers": "",
    "website": "https://www.confluent.io/",
    "sources": [
-    "https://docs.confluent.io/cloud/current/ai/streaming-agents/overview.html"
+    "https://docs.confluent.io/cloud/current/ai/streaming-agents/overview.html",
+    "https://newsroom.ibm.com/2025-12-08-ibm-to-acquire-confluent-to-create-smart-data-platform-for-enterprise-generative-ai",
+    "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
    ],
-   "buyer": ""
+   "buyer": "IBM"
   },
   {
    "id": "huawei-cloud",
@@ -743,8 +745,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
    "status": "Unknown",
@@ -776,8 +778,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
    "status": "Unknown",
@@ -810,8 +812,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
    "status": "Unknown",
@@ -844,8 +846,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
    "status": "Unknown",
@@ -878,8 +880,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
    "status": "Unknown",
@@ -1125,15 +1127,16 @@
    "secondaryName": "Security, identity and governance",
    "core": true,
    "entity": "Company",
-   "status": "Unknown",
+   "status": "Signed—pending close",
    "product": "Fiddler AI control plane; Centor Models",
    "problem": "AI evaluation, monitoring, runtime policy and governance",
    "customers": "",
    "website": "https://www.fiddler.ai/",
    "sources": [
-    "https://www.fiddler.ai/"
+    "https://www.fiddler.ai/",
+    "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/"
    ],
-   "buyer": ""
+   "buyer": "CrowdStrike"
   },
   {
    "id": "parea-ai",
@@ -1567,8 +1570,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
    "status": "Unknown",
@@ -1950,17 +1953,19 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
-   "status": "Unknown",
+   "status": "Active",
    "product": "Lightning AI platform; training / post-training / inference",
    "problem": "Unified platform for AI compute, experiments, training and deployment",
    "customers": "",
    "website": "https://lightning.ai/",
    "sources": [
-    "https://lightning.ai/"
+    "https://lightning.ai/",
+    "https://voltagepark.com/blog/lightning-ai-voltage-park-merger-to-create-the-first-cloud-built-for-ai",
+    "https://www.lw.com/en/news/2026/01/latham-advises-voltage-park-in-completed-merger-with-lightning-ai"
    ],
    "buyer": ""
   },
@@ -2281,8 +2286,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
    "status": "Unknown",
@@ -2311,8 +2316,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
    "status": "Unknown",
@@ -2341,8 +2346,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Company",
    "status": "Unknown",
@@ -3092,14 +3097,15 @@
    "secondaryName": "Databases and real-time state",
    "core": true,
    "entity": "Company",
-   "status": "Unknown",
+   "status": "Active",
    "product": "Databricks AI; Model Serving; MLflow; Unity Catalog",
    "problem": "Enterprise AI data, model serving, agent evaluation and governance platform",
    "customers": "",
    "website": "https://www.databricks.com/",
    "sources": [
     "https://www.databricks.com/product/artificial-intelligence",
-    "https://docs.databricks.com/aws/en/machine-learning/model-serving"
+    "https://docs.databricks.com/aws/en/machine-learning/model-serving",
+    "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/"
    ],
    "buyer": ""
   },
@@ -3152,13 +3158,14 @@
    "secondaryName": "Databases and real-time state",
    "core": true,
    "entity": "Company",
-   "status": "Unknown",
+   "status": "Active",
    "product": "LanceDB; Lance columnar format; Multimodal Lakehouse",
    "problem": "Unified data infrastructure for multimodal data storage, retrieval, training data and agent memory",
    "customers": "",
    "website": "https://www.lancedb.com/",
    "sources": [
-    "https://www.lancedb.com/"
+    "https://www.lancedb.com/",
+    "https://www.bvp.com/news/lancedb-the-data-layer-for-multimodal-ai"
    ],
    "buyer": ""
   },
@@ -5031,11 +5038,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Unclassified candidates",
-   "primaryId": "adjacent",
-   "primaryName": "Adjacent platforms and extended products",
-   "secondaryId": "discovery",
-   "secondaryName": "Other discovery records",
+   "sector": "Payments and commerce infrastructure",
+   "primaryId": "interfaces",
+   "primaryName": "Interaction and transaction infrastructure",
+   "secondaryId": "payments",
+   "secondaryName": "Agent payments and commerce",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -5091,8 +5098,8 @@
    "sector": "Unclassified candidates",
    "primaryId": "adjacent",
    "primaryName": "Adjacent platforms and extended products",
-   "secondaryId": "discovery",
-   "secondaryName": "Other discovery records",
+   "secondaryId": "models",
+   "secondaryName": "Foundation models and open-source ecosystem",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -5917,11 +5924,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Unclassified candidates",
-   "primaryId": "adjacent",
-   "primaryName": "Adjacent platforms and extended products",
-   "secondaryId": "discovery",
-   "secondaryName": "Other discovery records",
+   "sector": "Retrieval and knowledge processing",
+   "primaryId": "data",
+   "primaryName": "Data and knowledge infrastructure",
+   "secondaryId": "retrieval",
+   "secondaryName": "Search, retrieval and knowledge processing",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -7814,11 +7821,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Unclassified candidates",
-   "primaryId": "adjacent",
-   "primaryName": "Adjacent platforms and extended products",
-   "secondaryId": "discovery",
-   "secondaryName": "Other discovery records",
+   "sector": "Payments and commerce infrastructure",
+   "primaryId": "interfaces",
+   "primaryName": "Interaction and transaction infrastructure",
+   "secondaryId": "payments",
+   "secondaryName": "Agent payments and commerce",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -7905,15 +7912,20 @@
    "secondaryName": "Evals, observability and regression",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "",
    "problem": "",
    "customers": "",
    "website": "",
    "sources": [
-    "https://www.theagentstack.dev/tools/weights-biases/"
+    "https://www.theagentstack.dev/tools/weights-biases/",
+    "https://investors.coreweave.com/news/news-details/2025/CoreWeave-to-Acquire-Weights--Biases---Industry-Leading-AI-Developer-Platform-for-Building-and-Deploying-AI-Applications/default.aspx",
+    "https://forge.coreweave.com/wandb/wandb/wb-announcements/reports/W-B-being-acquired-by-CoreWeave--VmlldzoxMTY0MDI1MQ",
+    "https://investors.coreweave.com/news/news-details/2025/CoreWeave-Completes-Acquisition-of-Weights--Biases/default.aspx",
+    "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm",
+    "https://www.coreweave.com/companies/weights-and-biases"
    ],
-   "buyer": ""
+   "buyer": "CoreWeave"
   },
   {
    "id": "voidrun",
@@ -7978,11 +7990,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Unclassified candidates",
-   "primaryId": "adjacent",
-   "primaryName": "Adjacent platforms and extended products",
-   "secondaryId": "discovery",
-   "secondaryName": "Other discovery records",
+   "sector": "Voice infrastructure",
+   "primaryId": "interfaces",
+   "primaryName": "Interaction and transaction infrastructure",
+   "secondaryId": "voice",
+   "secondaryName": "Real-time voice and communications",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -8015,15 +8027,17 @@
    "secondaryName": "Security, identity and governance",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "",
    "problem": "",
    "customers": "",
    "website": "",
    "sources": [
-    "https://www.theagentstack.dev/tools/stytch/"
+    "https://www.theagentstack.dev/tools/stytch/",
+    "https://investors.twilio.com/node/14126/pdf",
+    "https://investors.twilio.com/static-files/5370245a-51ec-4552-9f37-9490ac9e2a37"
    ],
-   "buyer": ""
+   "buyer": "Twilio"
   },
   {
    "id": "stripe-agent-toolkit",
@@ -9143,15 +9157,17 @@
    "secondaryName": "Other discovery records",
    "core": false,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "",
    "problem": "",
    "customers": "",
    "website": "",
    "sources": [
-    "https://www.theagentstack.dev/tools/arize/"
+    "https://www.theagentstack.dev/tools/arize/",
+    "https://www.dynatrace.com/news/press-release/dynatrace-to-acquire-arize/",
+    "https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/"
    ],
-   "buyer": ""
+   "buyer": "Dynatrace"
   },
   {
    "id": "aio-sandbox",
@@ -9211,11 +9227,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Unclassified candidates",
-   "primaryId": "adjacent",
-   "primaryName": "Adjacent platforms and extended products",
-   "secondaryId": "discovery",
-   "secondaryName": "Other discovery records",
+   "sector": "Security, identity and governance",
+   "primaryId": "control",
+   "primaryName": "Quality, security and control",
+   "secondaryId": "security",
+   "secondaryName": "Security, identity and governance",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -9802,15 +9818,18 @@
    "secondaryName": "Security, identity and governance",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Signed—pending close",
    "product": "Security platform for AI copilots and agents.",
    "problem": "",
    "customers": "",
    "website": "https://zenity.io",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+    "https://valueaddvc.com/pulse/f5-zenity-700m-acquisition-ai-agent-security-2026",
+    "https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/"
    ],
-   "buyer": ""
+   "buyer": "F5"
   },
   {
    "id": "xai",
@@ -9832,15 +9851,17 @@
    "secondaryName": "Foundation models and open-source ecosystem",
    "core": false,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Grok models — Elon Musk's frontier AI lab.",
    "problem": "",
    "customers": "",
    "website": "https://x.ai",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://x.ai/news/xai-joins-spacex",
+    "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm"
    ],
-   "buyer": ""
+   "buyer": "SpaceX"
   },
   {
    "id": "writer",
@@ -9885,10 +9906,10 @@
    "geoConfidence": "unresolved",
    "geoSources": [],
    "sector": "Voice infrastructure",
-   "primaryId": "interfaces",
-   "primaryName": "Interaction and transaction infrastructure",
-   "secondaryId": "voice",
-   "secondaryName": "Real-time voice and communications",
+   "primaryId": "adjacent",
+   "primaryName": "Adjacent platforms and extended products",
+   "secondaryId": "applications",
+   "secondaryName": "Applications and developer entry points",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -9947,15 +9968,18 @@
    "secondaryName": "Search, retrieval and knowledge processing",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Embedding models optimized for retrieval.",
    "problem": "",
    "customers": "",
    "website": "https://voyageai.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.mongodb.com/company/newsroom/press-releases/mongodb-announces-acquisition-of-voyage-ai",
+    "https://investors.mongodb.com/2026-annual-report-and-proxy-statement",
+    "https://investors.mongodb.com/static-files/6dfce0db-cb5a-4ba2-8824-7912333e9bfd"
    ],
-   "buyer": ""
+   "buyer": "MongoDB"
   },
   {
    "id": "vmax",
@@ -10105,11 +10129,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Data platforms and databases",
-   "primaryId": "data",
-   "primaryName": "Data and knowledge infrastructure",
-   "secondaryId": "database",
-   "secondaryName": "Databases and real-time state",
+   "sector": "Durable execution and orchestration",
+   "primaryId": "execution",
+   "primaryName": "Execution and runtime",
+   "secondaryId": "durable",
+   "secondaryName": "Durable execution and scheduling",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -10168,15 +10192,16 @@
    "secondaryName": "Databases and real-time state",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Signed—pending close",
    "product": "Edge-native SQLite database for AI and web apps",
    "problem": "",
    "customers": "",
    "website": "https://turso.tech",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://supabase.com/blog/supabase-is-acquiring-turso"
    ],
-   "buyer": ""
+   "buyer": "Supabase"
   },
   {
    "id": "turing",
@@ -10336,11 +10361,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Browser and computer use",
-   "primaryId": "execution",
-   "primaryName": "Execution and runtime",
-   "secondaryId": "browser",
-   "secondaryName": "Browser and computer use",
+   "sector": "Payments and commerce infrastructure",
+   "primaryId": "interfaces",
+   "primaryName": "Interaction and transaction infrastructure",
+   "secondaryId": "payments",
+   "secondaryName": "Agent payments and commerce",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -10608,13 +10633,14 @@
    "secondaryName": "Databases and real-time state",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "Open-source backend/database platform; $5B valuation, 4M developers.",
    "problem": "",
    "customers": "",
    "website": "https://supabase.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/"
    ],
    "buyer": ""
   },
@@ -10629,10 +10655,10 @@
    "geoConfidence": "unresolved",
    "geoSources": [],
    "sector": "Voice infrastructure",
-   "primaryId": "interfaces",
-   "primaryName": "Interaction and transaction infrastructure",
-   "secondaryId": "voice",
-   "secondaryName": "Real-time voice and communications",
+   "primaryId": "adjacent",
+   "primaryName": "Adjacent platforms and extended products",
+   "secondaryId": "applications",
+   "secondaryName": "Applications and developer entry points",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -10687,15 +10713,17 @@
    "secondaryName": "Tool connectivity and integration",
    "core": false,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "SDK generation for API-first companies.",
    "problem": "",
    "customers": "",
    "website": "https://stainlessapi.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.anthropic.com/news/anthropic-acquires-stainless",
+    "https://www.stainless.com/blog/stainless-is-joining-anthropic/"
    ],
-   "buyer": ""
+   "buyer": "Anthropic"
   },
   {
    "id": "snorkel-ai",
@@ -10768,8 +10796,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -10906,8 +10934,8 @@
    "sector": "Training data and RL environments",
    "primaryId": "feedback",
    "primaryName": "Training data and feedback",
-   "secondaryId": "rl-environment",
-   "secondaryName": "Agent trajectories and RL environments",
+   "secondaryId": "expert-data",
+   "secondaryName": "Expert, labeling and synthetic data",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -11132,15 +11160,17 @@
    "secondaryName": "Inference engines and services",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Run and deploy ML models with a simple API.",
    "problem": "",
    "customers": "",
    "website": "https://replicate.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.cloudflare.com/en-gb/press/press-releases/2025/cloudflare-to-acquire-replicate-to-build-the-most-seamless-ai-cloud-for-developers/",
+    "https://blog.cloudflare.com/tag/acquisitions/"
    ],
-   "buyer": ""
+   "buyer": "Cloudflare"
   },
   {
    "id": "relace",
@@ -11383,15 +11413,18 @@
    "secondaryName": "Security, identity and governance",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "AI/ML supply chain security.",
    "problem": "",
    "customers": "",
    "website": "https://protectai.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.paloaltonetworks.com/company/press/2025/palo-alto-networks-announces-intent-to-acquire-protect-ai--a-game-changing-security-for-ai-company",
+    "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-completes-acquisition-protect-ai",
+    "https://investors.paloaltonetworks.com/static-files/f2f15200-725b-44cc-9988-4fdacf624c98"
    ],
-   "buyer": ""
+   "buyer": "Palo Alto Networks"
   },
   {
    "id": "prorata",
@@ -11435,8 +11468,8 @@
    "sector": "Training data and RL environments",
    "primaryId": "feedback",
    "primaryName": "Training data and feedback",
-   "secondaryId": "rl-environment",
-   "secondaryName": "Agent trajectories and RL environments",
+   "secondaryId": "expert-data",
+   "secondaryName": "Expert, labeling and synthetic data",
    "core": true,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -11515,11 +11548,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Data platforms and databases",
-   "primaryId": "data",
-   "primaryName": "Data and knowledge infrastructure",
-   "secondaryId": "database",
-   "secondaryName": "Databases and real-time state",
+   "sector": "Durable execution and orchestration",
+   "primaryId": "execution",
+   "primaryName": "Execution and runtime",
+   "secondaryId": "durable",
+   "secondaryName": "Durable execution and scheduling",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -11691,15 +11724,17 @@
    "secondaryName": "Agent payments and commerce",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Usage-based billing infrastructure for AI companies.",
    "problem": "",
    "customers": "",
    "website": "https://withorb.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.adyen.com/press-and-media/jtrg4qd7j3p4rj",
+    "https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates"
    ],
-   "buyer": ""
+   "buyer": "Adyen"
   },
   {
    "id": "openpipe",
@@ -11716,15 +11751,17 @@
    "secondaryName": "Training and post-training platforms",
    "core": false,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Fine-tuning and RL tooling for building specialized models and reliable AI agents. Acquired by CoreWeave.",
    "problem": "",
    "customers": "",
    "website": "https://openpipe.ai/",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://coreweave.com/news/coreweave-to-acquire-openpipe-leader-in-reinforcement-learning",
+    "https://s205.q4cdn.com/133937190/files/doc_financials/2025/q3/CoreWeave-Inc-10-Q-Q3-2025-8.pdf"
    ],
-   "buyer": ""
+   "buyer": "CoreWeave"
   },
   {
    "id": "openreward",
@@ -12033,15 +12070,19 @@
    "secondaryName": "Databases and real-time state",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Serverless Postgres with pgvector for embeddings.",
    "problem": "",
    "customers": "",
    "website": "https://neon.tech",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://neon.com/blog/neon-and-databricks",
+    "https://answers.databricks.com/introducing-lakebase-databricks-co-founder-chief-architect-reynold-xin-waGy8eYJvMg",
+    "https://neon.com/about-us",
+    "https://www.databricks.com/blog/databricks-neon"
    ],
-   "buyer": ""
+   "buyer": "Databricks"
   },
   {
    "id": "neo4j",
@@ -12177,16 +12218,18 @@
    "secondaryName": "Inference engines and services",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "MAX inference platform and Mojo language; hardware-agnostic AI compute stack.",
    "problem": "",
    "customers": "",
    "website": "https://modular.com",
    "sources": [
     "https://enterpriseaimap.com/api/graph",
-    "https://www.bentoml.com/blog/bentoml-is-joining-modular"
+    "https://www.bentoml.com/blog/bentoml-is-joining-modular",
+    "https://modular.com/blog/qualcomm-to-acquire-modular",
+    "https://www.sec.gov/Archives/edgar/data/804328/000080432826000086/qcom-20260628.htm"
    ],
-   "buyer": ""
+   "buyer": "Qualcomm"
   },
   {
    "id": "mithril",
@@ -12201,8 +12244,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -12295,13 +12338,14 @@
    "secondaryName": "Expert, labeling and synthetic data",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "AI platform recruiting specialized human experts for data labeling, annotation, and AI training — scaled to $100M ARR in 2025.",
    "problem": "",
    "customers": "",
    "website": "https://micro1.ai",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.forbes.com.au/news/uncategorized/this-25-year-old-raised-us100-million-for-his-ai-startup-at-a-us4-billion-valuation/"
    ],
    "buyer": ""
   },
@@ -12672,16 +12716,18 @@
    "secondaryName": "Security, identity and governance",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Real-time prompt injection defense and LLM security.",
    "problem": "",
    "customers": "",
    "website": "https://lakera.ai",
    "sources": [
     "https://enterpriseaimap.com/api/graph",
-    "https://docs.lakera.ai/"
+    "https://docs.lakera.ai/",
+    "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/",
+    "https://www.crnasia.com/india/news-network/news/check-point-software-technologies-completes-acquisition-of-lakera/"
    ],
-   "buyer": ""
+   "buyer": "Check Point"
   },
   {
    "id": "lago",
@@ -12790,15 +12836,17 @@
    "secondaryName": "Search, retrieval and knowledge processing",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Multimodal embeddings and reranking models.",
    "problem": "",
    "customers": "",
    "website": "https://jina.ai",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://businesswire.com/news/home/20251009619654/en/Elastic-Completes-Acquisition-of-Jina-AI",
+    "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/estc-20260430.htm"
    ],
-   "buyer": ""
+   "buyer": "Elastic"
   },
   {
    "id": "isidor",
@@ -12976,8 +13024,8 @@
    "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
-   "secondaryId": "inference",
-   "secondaryName": "Inference engines and services",
+   "secondaryId": "cloud",
+   "secondaryName": "GPU clouds and compute scheduling",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -13016,7 +13064,8 @@
    "customers": "",
    "website": "https://hume.ai",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.wired.com/story/google-hires-hume-ai-ceo-licensing-deal-gemini/"
    ],
    "buyer": ""
   },
@@ -13070,15 +13119,16 @@
    "secondaryName": "Evals, observability and regression",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Signed—pending close",
    "product": "LLM evaluation and tracing for production AI",
    "problem": "",
    "customers": "",
    "website": "https://honeyhive.ai",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.honeyhive.ai"
    ],
-   "buyer": ""
+   "buyer": "Elastic"
   },
   {
    "id": "hud",
@@ -13357,7 +13407,8 @@
    "customers": "",
    "website": "https://groq.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://techcrunch.com/2025/12/24/nvidia-acquires-ai-chip-challenger-groq-for-20b-report-says/"
    ],
    "buyer": ""
   },
@@ -13473,15 +13524,16 @@
    "secondaryName": "Evals, observability and regression",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Evaluation and observability for LLM applications.",
    "problem": "",
    "customers": "",
    "website": "https://rungalileo.io",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://blogs.cisco.com/news/cisco-announces-the-intent-to-acquire-galileo"
    ],
-   "buyer": ""
+   "buyer": "Cisco"
   },
   {
    "id": "frontegg",
@@ -13713,13 +13765,14 @@
    "secondaryName": "Inference engines and services",
    "core": false,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "Fast inference for generative AI models",
    "problem": "",
    "customers": "",
    "website": "https://fal.ai",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/"
    ],
    "buyer": ""
   },
@@ -13769,15 +13822,17 @@
    "secondaryName": "Databases and real-time state",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Local-first sync engine for AI and real-time apps",
    "problem": "",
    "customers": "",
    "website": "https://electric-sql.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.databricks.com/blog/electric-joins-databricks-bring-wasm-postgres-ai-agent-sandboxes",
+    "https://neon.com/blog/electric-joins-neon"
    ],
-   "buyer": ""
+   "buyer": "Databricks"
   },
   {
    "id": "distributional",
@@ -13916,13 +13971,14 @@
    "secondaryName": "Real-time voice and communications",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "Speech-to-text and voice AI infrastructure.",
    "problem": "",
    "customers": "",
    "website": "https://deepgram.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://finance.yahoo.com/news/deepgram-raises-130m-1-3bn-155254615.html"
    ],
    "buyer": ""
   },
@@ -13999,8 +14055,8 @@
    "sector": "Training data and RL environments",
    "primaryId": "feedback",
    "primaryName": "Training data and feedback",
-   "secondaryId": "rl-environment",
-   "secondaryName": "Agent trajectories and RL environments",
+   "secondaryId": "expert-data",
+   "secondaryName": "Expert, labeling and synthetic data",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -14026,8 +14082,8 @@
    "sector": "Training data and RL environments",
    "primaryId": "feedback",
    "primaryName": "Training data and feedback",
-   "secondaryId": "rl-environment",
-   "secondaryName": "Agent trajectories and RL environments",
+   "secondaryId": "expert-data",
+   "secondaryName": "Expert, labeling and synthetic data",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -14050,11 +14106,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Data platforms and databases",
-   "primaryId": "data",
-   "primaryName": "Data and knowledge infrastructure",
-   "secondaryId": "database",
-   "secondaryName": "Databases and real-time state",
+   "sector": "Durable execution and orchestration",
+   "primaryId": "execution",
+   "primaryName": "Execution and runtime",
+   "secondaryId": "durable",
+   "secondaryName": "Durable execution and scheduling",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -14087,13 +14143,14 @@
    "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "Vertically integrated AI infrastructure company combining AI cloud, managed inference, and AI-optimized data centers.",
    "problem": "",
    "customers": "",
    "website": "https://www.crusoe.ai",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
    ],
    "buyer": ""
   },
@@ -14290,13 +14347,14 @@
    "secondaryName": "Chips and physical infrastructure",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "Wafer-scale AI inference systems.",
    "problem": "",
    "customers": "",
    "website": "https://cerebras.net",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.cerebras.ai/press-release/cerebras-systems-announces-closing-of-initial-public-offering"
    ],
    "buyer": ""
   },
@@ -14310,11 +14368,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Browser and computer use",
-   "primaryId": "execution",
-   "primaryName": "Execution and runtime",
-   "secondaryId": "browser",
-   "secondaryName": "Browser and computer use",
+   "sector": "Data platforms and databases",
+   "primaryId": "data",
+   "primaryName": "Data and knowledge infrastructure",
+   "secondaryId": "database",
+   "secondaryName": "Databases and real-time state",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -14516,16 +14574,18 @@
    "secondaryName": "Evals, observability and regression",
    "core": true,
    "entity": "Company",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "ML and LLM observability platform.",
    "problem": "",
    "customers": "",
    "website": "https://arize.com",
    "sources": [
     "https://enterpriseaimap.com/api/graph",
-    "https://arize.com/"
+    "https://arize.com/",
+    "https://www.dynatrace.com/news/press-release/dynatrace-to-acquire-arize/",
+    "https://www.dynatrace.com/news/press-release/dynatrace-completes-acquisition-of-arize/"
    ],
-   "buyer": ""
+   "buyer": "Dynatrace"
   },
   {
    "id": "arena",
@@ -14619,22 +14679,24 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Training data and RL environments",
+   "sector": "Compute, training and inference",
    "primaryId": "compute",
    "primaryName": "Compute and model serving",
    "secondaryId": "training",
    "secondaryName": "Training and post-training platforms",
    "core": false,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Signed—pending close",
    "product": "Builds enterprise continual-learning and RL infrastructure so companies can turn institutional knowledge into proprietary agent workforces.",
    "problem": "",
    "customers": "",
    "website": "https://appliedcompute.com/",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex992pressrelease_november.htm",
+    "https://thenextweb.com/news/palo-alto-networks-applied-compute-4-5bn-open-weight-ai"
    ],
-   "buyer": ""
+   "buyer": "Palo Alto Networks"
   },
   {
    "id": "anyscale",
@@ -14657,13 +14719,14 @@
    "secondaryName": "GPU clouds and compute scheduling",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "Unified AI platform from the creators of Ray for data processing, training, and inference at scale.",
    "problem": "",
    "customers": "",
    "website": "https://www.anyscale.com",
    "sources": [
-    "https://enterpriseaimap.com/api/graph"
+    "https://enterpriseaimap.com/api/graph",
+    "https://www.nscale.com/press-releases/nscale-and-anyscale-end-acquisition-agreement"
    ],
    "buyer": ""
   },
@@ -14709,8 +14772,8 @@
    "sector": "Training data and RL environments",
    "primaryId": "feedback",
    "primaryName": "Training data and feedback",
-   "secondaryId": "rl-environment",
-   "secondaryName": "Agent trajectories and RL environments",
+   "secondaryId": "expert-data",
+   "secondaryName": "Expert, labeling and synthetic data",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -14898,11 +14961,11 @@
    "location": "",
    "geoConfidence": "unresolved",
    "geoSources": [],
-   "sector": "Unclassified candidates",
-   "primaryId": "adjacent",
-   "primaryName": "Adjacent platforms and extended products",
-   "secondaryId": "discovery",
-   "secondaryName": "Other discovery records",
+   "sector": "Tool connectivity and authorization",
+   "primaryId": "development",
+   "primaryName": "Development and integration",
+   "secondaryId": "connectors",
+   "secondaryName": "Tool connectivity and integration",
    "core": false,
    "entity": "Undetermined",
    "status": "Unknown",
@@ -15347,14 +15410,15 @@
    "secondaryName": "Expert, labeling and synthetic data",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "AI platform connecting frontier labs with expert human intelligence for training data, annotation, and model evaluation.",
    "problem": "",
    "customers": "",
    "website": "https://mercor.com",
    "sources": [
     "https://enterpriseaimap.com/api/graph",
-    "https://www.getreadyforagents.com/companies/agent-infrastructure/"
+    "https://www.getreadyforagents.com/companies/agent-infrastructure/",
+    "https://techstartups.com/2026/11/11/mercor-raises-750m-at-20b-valuation-doubling-its-worth-in-just-over-a-year-with-backing-from-nvidia-salesforce"
    ],
    "buyer": ""
   },
@@ -15554,7 +15618,7 @@
    "secondaryName": "Tool connectivity and integration",
    "core": false,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "",
    "problem": "",
    "customers": "",
@@ -15562,9 +15626,10 @@
    "sources": [
     "https://agentstackdirectory.com/tools/smithery/",
     "https://www.getreadyforagents.com/companies/agent-infrastructure/",
-    "https://www.theagentstack.dev/tools/smithery/"
+    "https://www.theagentstack.dev/tools/smithery/",
+    "https://www.arcade.dev/blog/smithery-joins-arcade/"
    ],
-   "buyer": ""
+   "buyer": "Arcade.dev"
   },
   {
    "id": "weaviate",
@@ -15885,14 +15950,15 @@
    "secondaryName": "Real-time voice and communications",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "AI voice synthesis and cloning platform.",
    "problem": "",
    "customers": "",
    "website": "https://elevenlabs.io",
    "sources": [
     "https://enterpriseaimap.com/api/graph",
-    "https://www.theagentstack.dev/tools/elevenlabs/"
+    "https://www.theagentstack.dev/tools/elevenlabs/",
+    "https://elevenlabs.io/blog/series-d"
    ],
    "buyer": ""
   },
@@ -15977,16 +16043,17 @@
    "secondaryName": "Databases and real-time state",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Signed—pending close",
    "product": "Open-source embedding database for AI apps.",
    "problem": "",
    "customers": "",
    "website": "https://trychroma.com",
    "sources": [
     "https://enterpriseaimap.com/api/graph",
-    "https://www.theagentstack.dev/tools/chroma/"
+    "https://www.theagentstack.dev/tools/chroma/",
+    "https://www.trychroma.com/blog/chroma-joins-replit"
    ],
-   "buyer": ""
+   "buyer": "Replit"
   },
   {
    "id": "bland-ai",
@@ -16162,7 +16229,7 @@
    "secondaryName": "Real-time voice and communications",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Active",
    "product": "Real-time audio/video infrastructure for voice AI agents",
    "problem": "",
    "customers": "",
@@ -16170,7 +16237,8 @@
    "sources": [
     "https://enterpriseaimap.com/api/graph",
     "https://www.getreadyforagents.com/companies/agent-infrastructure/",
-    "https://www.theagentstack.dev/tools/livekit/"
+    "https://www.theagentstack.dev/tools/livekit/",
+    "https://livekit.com/blog/livekit-series-c"
    ],
    "buyer": ""
   },
@@ -16227,7 +16295,7 @@
    "secondaryName": "Search, retrieval and knowledge processing",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "Search API built specifically for AI agents.",
    "problem": "",
    "customers": "",
@@ -16235,9 +16303,11 @@
    "sources": [
     "https://agentstackdirectory.com/tools/tavily/",
     "https://enterpriseaimap.com/api/graph",
-    "https://www.theagentstack.dev/tools/tavily/"
+    "https://www.theagentstack.dev/tools/tavily/",
+    "https://nebius.com/newsroom/nebius-announces-agreement-to-acquire-tavily-to-add-agentic-search-to-its-ai-cloud-platform",
+    "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm"
    ],
-   "buyer": ""
+   "buyer": "Nebius"
   },
   {
    "id": "supermemory",
@@ -16415,7 +16485,7 @@
    "secondaryName": "Model routing and gateways",
    "core": true,
    "entity": "Undetermined",
-   "status": "Unknown",
+   "status": "Acquired",
    "product": "LLM gateway with observability and caching.",
    "problem": "",
    "customers": "",
@@ -16423,9 +16493,11 @@
    "sources": [
     "https://agentstackdirectory.com/tools/helicone/",
     "https://enterpriseaimap.com/api/graph",
-    "https://www.theagentstack.dev/tools/helicone/"
+    "https://www.theagentstack.dev/tools/helicone/",
+    "https://www.mintlify.com/blog/mintlify-acquires-helicone",
+    "https://www.helicone.ai"
    ],
-   "buyer": ""
+   "buyer": "Experiential Labs (previously Mintlify)"
   },
   {
    "id": "cognee",
@@ -16578,7 +16650,8 @@
    "website": "",
    "sources": [
     "https://www.langchain.com/blog/series-b",
-    "https://www.langchain.com/blog/three-years-langchain"
+    "https://www.langchain.com/blog/three-years-langchain",
+    "https://www.langchain.com/blog/series-c"
    ],
    "buyer": ""
   },
@@ -16612,7 +16685,8 @@
    "website": "https://together.ai",
    "sources": [
     "https://www.together.ai/blog/announcing-our-series-c",
-    "https://www.together.ai/about-us"
+    "https://www.together.ai/about-us",
+    "https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800m-leaps-to-8-3b-valuation"
    ],
    "buyer": ""
   },
@@ -16674,7 +16748,9 @@
    "website": "https://baseten.co",
    "sources": [
     "https://www.baseten.co/blog/announcing-our-series-f/",
-    "https://www.baseten.co/about-us/"
+    "https://www.baseten.co/about-us/",
+    "https://www.baseten.co/blog/announcing-our-series-g/",
+    "https://americanbazaaronline.com/2026/12/04/baseten-raises-3-billion-in-series-g-funding-at-30-billion-valuation-493862/"
    ],
    "buyer": ""
   },
@@ -16790,7 +16866,7 @@
    "secondaryName": "Model routing and gateways",
    "core": true,
    "entity": "Company",
-   "status": "Active",
+   "status": "Acquired",
    "product": "AI gateway, observability, governance and agent control plane",
    "problem": "Make multi-model production AI reliable, observable and governed",
    "customers": "SiteGPT; Snorkel AI; Qoala | SiteGPT processed 6B tokens across 13+ models using Portkey routing, failover and observability",
@@ -16798,9 +16874,13 @@
    "sources": [
     "https://portkey.ai/blog/series-a-funding/",
     "https://portkey.ai/portkey-ai-info-page",
-    "https://portkey.ai/case-studies/sitegpt-built-ai-customer-support-platform"
+    "https://portkey.ai/case-studies/sitegpt-built-ai-customer-support-platform",
+    "https://investors.paloaltonetworks.com/static-files/8326c161-2486-49f1-8d63-38213de7400a",
+    "https://origin-www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents",
+    "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/R16.htm",
+    "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-completes-acquisition-portkey-secure-ai"
    ],
-   "buyer": ""
+   "buyer": "Palo Alto Networks"
   },
   {
    "id": "openrouter",
@@ -16821,7 +16901,7 @@
    "secondaryName": "Model routing and gateways",
    "core": true,
    "entity": "Company",
-   "status": "Active",
+   "status": "Acquired",
    "product": "Unified model API, marketplace and intelligent routing control plane",
    "problem": "Route across model providers for reliability, cost, quality and compliance",
    "customers": "8M+ developers; named enterprise customers not disclosed in round announcement | Weekly volume grew to 25T tokens across 400+ models; platform handles provider routing and failover for production agents",
@@ -16829,9 +16909,11 @@
    "sources": [
     "https://openrouter.ai/blog/announcements/series-b/",
     "https://capitalg.com/portfolio/openrouter/",
-    "https://openrouter.ai/about"
+    "https://openrouter.ai/about",
+    "https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter",
+    "https://aitoolranked.com/news/stripe-completes-openrouter-acquisition"
    ],
-   "buyer": ""
+   "buyer": "Stripe"
   },
   {
    "id": "modal",
@@ -16894,9 +16976,10 @@
     "https://langfuse.com/press",
     "https://langfuse.com/blog/joining-clickhouse",
     "https://langfuse.com/users",
-    "https://langfuse.com/blog/announcing-our-seed-round"
+    "https://langfuse.com/blog/announcing-our-seed-round",
+    "https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability"
    ],
-   "buyer": ""
+   "buyer": "ClickHouse"
   },
   {
    "id": "inngest",
@@ -17201,9 +17284,10 @@
    "sources": [
     "https://blaxel.ai/blog/Blaxel-Raises-7-3M-Seed-Round-led-by-First-Round-to-Build-Cloud-Infrastructure-for-the-AI-Agent-Eco-23247e47b1ea8067b923d998364e3ced",
     "https://blaxel.ai/blog/blaxel-is-joining-baseten-to-build-the-future-of-agentic-infrastructure",
-    "https://blaxel.ai/blog/2025-blaxel-our-year-end-round-up"
+    "https://blaxel.ai/blog/2025-blaxel-our-year-end-round-up",
+    "https://www.baseten.co/blog/blaxel-is-joining-baseten-to-build-the-future-of-agentic-cloud/"
    ],
-   "buyer": ""
+   "buyer": "Baseten"
   },
   {
    "id": "nango",
@@ -17454,7 +17538,7 @@
   }
  ],
  "market": {
-  "cutoff": "2026-11-01",
+  "cutoff": "2026-12-21",
   "currency": "USD",
   "unit": "million",
   "events": [
@@ -23314,10 +23398,10 @@
     "datePrecision": "day",
     "buyer": "Snowflake",
     "scope": "company",
-    "status": "signed",
-    "closedDate": null,
-    "valueUsdM": null,
-    "valueText": "Undisclosed",
+    "status": "completed",
+    "closedDate": "2024-11-25",
+    "valueUsdM": 106.8,
+    "valueText": "US$106.8M (purchase consideration, Form 10-K)",
     "confidence": "partial",
     "sources": [
      {
@@ -23325,7 +23409,14 @@
       "title": "Datavolo → Snowflake",
       "kind": "company",
       "accessed": "2026-10-31",
-      "evidence": "Open data integration based on Apache NiFi, used to feed unstructured data into the Snowflake AI Data Cloud. Original amount basis: undisclosed"
+      "evidence": "Open data integration based on Apache NiFi, used to bring unstructured data into the Snowflake AI Data Cloud. Original amount basis: US$106.8M (purchase consideration, Form 10-K)"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014725000052/snow-20250131.htm",
+      "title": "Datavolo → Snowflake",
+      "kind": "company",
+      "accessed": "2026-10-31",
+      "evidence": "Open data integration based on Apache NiFi, used to bring unstructured data into the Snowflake AI Data Cloud. Original amount basis: US$106.8M (purchase consideration, Form 10-K)"
      }
     ],
     "note": "Open data integration based on Apache NiFi, used to feed unstructured data into the Snowflake AI Data Cloud.",
@@ -23338,12 +23429,13 @@
     "dateOrder": "2024-11-20",
     "quarter": "2024-Q4",
     "buyerType": null,
+    "completedBy": "2024-11-25",
     "primarySource": {
      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-agrees-to-acquire-open-data-integration-platform-datavolo/",
      "title": "Datavolo → Snowflake",
      "kind": "company",
      "accessed": "2026-10-31",
-     "evidence": "Open data integration based on Apache NiFi, used to feed unstructured data into the Snowflake AI Data Cloud. Original amount basis: undisclosed"
+     "evidence": "Open data integration based on Apache NiFi, used to bring unstructured data into the Snowflake AI Data Cloud. Original amount basis: US$106.8M (purchase consideration, Form 10-K)"
     },
     "id": "legacy-deal-datavolo",
     "companyId": "datavolo"
@@ -23634,7 +23726,7 @@
     "buyer": "Coralogix",
     "buyerType": "security_finance_compute",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -24961,7 +25053,7 @@
     "buyer": "IBM",
     "buyerType": "data",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -26213,7 +26305,7 @@
     "buyer": "Databricks",
     "buyerType": "data",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -26636,7 +26728,7 @@
     "buyer": "Databricks",
     "buyerType": "data",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -28391,7 +28483,7 @@
     "buyer": "Workday",
     "buyerType": "saas",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -28488,7 +28580,7 @@
     "buyer": "Databricks",
     "buyerType": "data",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -28783,7 +28875,7 @@
     "datePrecision": "day",
     "buyer": "OpenAI",
     "scope": "company",
-    "status": "signed",
+    "status": "completed",
     "closedDate": null,
     "valueUsdM": null,
     "valueText": "Undisclosed",
@@ -28814,6 +28906,7 @@
     "dateOrder": "2025-09-02",
     "quarter": "2025-Q3",
     "buyerType": null,
+    "completedBy": "2026-05-05",
     "primarySource": {
      "url": "https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig/",
      "title": "Statsig → OpenAI",
@@ -29420,6 +29513,60 @@
     },
     "id": "nebius-2025-09-convertible-notes",
     "companyId": "nebius"
+   },
+   {
+    "company": "Lakera",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2025-09-16",
+    "datePrecision": "day",
+    "closedDate": null,
+    "status": "completed",
+    "buyer": "Check Point",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": null,
+    "valueText": "Undisclosed; media estimate of about $300M",
+    "valueBasis": "undisclosed",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "The closing date is undisclosed; the latest report date is used as an upper bound.",
+    "sources": [
+     {
+      "url": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/",
+      "title": "Check Point Acquires Lakera",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Acquisition agreement announced 2025-09-16."
+     },
+     {
+      "url": "https://www.crnasia.com/india/news-network/news/check-point-software-technologies-completes-acquisition-of-lakera/",
+      "title": "Check Point completes acquisition of Lakera",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Reports that Check Point has officially completed the acquisition of Lakera."
+     }
+    ],
+    "completedBy": "2026-01-27",
+    "sector": "Security, identity and governance",
+    "countries": [
+     "Switzerland",
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2025-09-16",
+    "quarter": "2025-Q3",
+    "primarySource": {
+     "url": "https://www.checkpoint.com/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/",
+     "title": "Check Point Acquires Lakera",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Acquisition agreement announced 2025-09-16."
+    },
+    "id": "lakera-checkpoint-2025",
+    "companyId": "lakera"
    },
    {
     "company": "Groq",
@@ -30099,6 +30246,60 @@
     },
     "id": "clickhouse-2025-series-c-extension",
     "companyId": "clickhouse"
+   },
+   {
+    "company": "Jina AI",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2025-10-09",
+    "datePrecision": "day",
+    "closedDate": "2025-10-07",
+    "status": "completed",
+    "buyer": "Elastic",
+    "buyerType": "data",
+    "valueUsdM": 43.4,
+    "valueText": "$43.4M (purchase consideration, Form 10-K)",
+    "valueBasis": "purchase consideration",
+    "scope": "company",
+    "sourceBasis": "regulatory",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://businesswire.com/news/home/20251009619654/en/Elastic-Completes-Acquisition-of-Jina-AI",
+      "title": "Elastic Completes Acquisition of Jina AI",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Completion announced 2025-10-09."
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/estc-20260430.htm",
+      "title": "Elastic Form 10-K, fiscal 2026",
+      "kind": "regulatory",
+      "accessed": "2026-12-21",
+      "evidence": "Acquired 100% of Conic AI Technology Limited (Jina AI) on 2025-10-07 for $43.4M, including a $6.9M indemnity holdback."
+     }
+    ],
+    "sector": "Retrieval and knowledge processing",
+    "countries": [
+     "United States",
+     "Germany"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2025-10-09",
+    "quarter": "2025-Q4",
+    "completedBy": "2025-10-07",
+    "primarySource": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/estc-20260430.htm",
+     "title": "Elastic Form 10-K, fiscal 2026",
+     "kind": "regulatory",
+     "accessed": "2026-12-21",
+     "evidence": "Acquired 100% of Conic AI Technology Limited (Jina AI) on 2025-10-07 for $43.4M, including a $6.9M indemnity holdback."
+    },
+    "id": "jina-elastic-2025",
+    "companyId": "jina-ai"
    },
    {
     "company": "n8n",
@@ -31182,7 +31383,7 @@
     "buyer": "Workday",
     "buyerType": "saas",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -31320,6 +31521,98 @@
     },
     "id": "retell-ai-2025-annualized-revenue",
     "companyId": "retell-ai"
+   },
+   {
+    "company": "fal",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2025-12",
+    "datePrecision": "month",
+    "valueUsdM": 140,
+    "valueText": "$140M raised at a $4.5B valuation",
+    "round": "Series D",
+    "valuationUsdM": 4500,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "media_report",
+    "confidence": "partial",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+      "title": "fal raises $1.3B at a $16B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "The report recaps a December 2025 round of $140M at a $4.5B valuation."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2025-12-01",
+    "quarter": "2025-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+     "title": "fal raises $1.3B at a $16B valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "The report recaps a December 2025 round of $140M at a $4.5B valuation."
+    },
+    "id": "fal-2025-12-round",
+    "companyId": "fal"
+   },
+   {
+    "company": "fal",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2025-12",
+    "datePrecision": "month",
+    "valueUsdM": 4500,
+    "valueText": "Series D disclosed valuation",
+    "round": "Series D",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "media_report",
+    "confidence": "partial",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+      "title": "fal raises $1.3B at a $16B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "The report recaps a December 2025 round of $140M at a $4.5B valuation."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2025-12-01",
+    "quarter": "2025-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+     "title": "fal raises $1.3B at a $16B valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "The report recaps a December 2025 round of $140M at a $4.5B valuation."
+    },
+    "valuationBasis": "Funding-round valuation; pre-money / post-money not inferred where unspecified",
+    "id": "fal-2025-12-round-valuation",
+    "companyId": "fal",
+    "derivedFrom": "fal-2025-12-round"
    },
    {
     "company": "Antithesis",
@@ -31469,6 +31762,98 @@
     "alsoReportedIn": [
      "legacy-deal-confluent"
     ]
+   },
+   {
+    "company": "Databricks",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2025-12-16",
+    "datePrecision": "day",
+    "valueUsdM": 4000,
+    "valueText": "Series L above $4B",
+    "round": "Series L",
+    "valuationUsdM": 134000,
+    "lowerBound": true,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "Recorded as a lower bound at first announcement; the February 2026 additional close is a separate entry. Together they are about $5B, with no double count.",
+    "sources": [
+     {
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4-8b-revenue-run-rate-growing-55-year-over-year",
+      "title": "Databricks is raising >$4B Series L at $134B valuation",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2025-12-16: raising a Series L of more than $4B at a $134B valuation."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2025-12-16",
+    "quarter": "2025-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4-8b-revenue-run-rate-growing-55-year-over-year",
+     "title": "Databricks is raising >$4B Series L at $134B valuation",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2025-12-16: raising a Series L of more than $4B at a $134B valuation."
+    },
+    "id": "databricks-2025-12-series-l",
+    "companyId": "databricks"
+   },
+   {
+    "company": "Databricks",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2025-12-16",
+    "datePrecision": "day",
+    "valueUsdM": 134000,
+    "valueText": "Series L disclosed valuation",
+    "round": "Series L",
+    "valuationUsdM": null,
+    "lowerBound": true,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "Recorded as a lower bound at first announcement; the February 2026 additional close is a separate entry. Together they are about $5B, with no double count.",
+    "sources": [
+     {
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4-8b-revenue-run-rate-growing-55-year-over-year",
+      "title": "Databricks is raising >$4B Series L at $134B valuation",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2025-12-16: raising a Series L of more than $4B at a $134B valuation."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2025-12-16",
+    "quarter": "2025-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4-8b-revenue-run-rate-growing-55-year-over-year",
+     "title": "Databricks is raising >$4B Series L at $134B valuation",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2025-12-16: raising a Series L of more than $4B at a $134B valuation."
+    },
+    "valuationBasis": "Funding-round valuation; pre-money / post-money not inferred where unspecified",
+    "id": "databricks-2025-12-series-l-valuation",
+    "companyId": "databricks",
+    "derivedFrom": "databricks-2025-12-series-l"
    },
    {
     "company": "Trigger.dev",
@@ -32593,6 +32978,51 @@
    },
    {
     "company": "Deepgram",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-01-13",
+    "datePrecision": "day",
+    "valueUsdM": 130,
+    "valueText": "Series C of $130M at a $1.3B valuation",
+    "round": "Series C",
+    "valuationUsdM": 1300,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://finance.yahoo.com/news/deepgram-raises-130m-1-3bn-155254615.html",
+      "title": "Deepgram raises $130m at $1.3bn valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Series C of $130M at a $1.3B valuation, led by AVP."
+     }
+    ],
+    "sector": "Voice infrastructure",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-01-13",
+    "quarter": "2026-Q1",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://finance.yahoo.com/news/deepgram-raises-130m-1-3bn-155254615.html",
+     "title": "Deepgram raises $130m at $1.3bn valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Series C of $130M at a $1.3B valuation, led by AVP."
+    },
+    "id": "deepgram-2026-01-series-c",
+    "companyId": "deepgram"
+   },
+   {
+    "company": "Deepgram",
     "type": "valuation",
     "kind": "valuation",
     "date": "2026-01-13",
@@ -32639,6 +33069,50 @@
     },
     "id": "public-deepgram-2026-01-13-valuation-valuation-12",
     "companyId": "deepgram"
+   },
+   {
+    "company": "Metronome",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-01-14",
+    "datePrecision": "day",
+    "closedDate": "2026-01-14",
+    "status": "completed",
+    "buyer": "Stripe",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": null,
+    "valueText": "Undisclosed",
+    "valueBasis": "undisclosed",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://stripe.com/gb/newsroom/news/stripe-completes-metronome-acquisition",
+      "title": "Stripe completes Metronome acquisition",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced on 2026-01-14 that the acquisition of Metronome is complete."
+     }
+    ],
+    "sector": "Payments and commerce infrastructure",
+    "countries": [],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-01-14",
+    "quarter": "2026-Q1",
+    "completedBy": "2026-01-14",
+    "primarySource": {
+     "url": "https://stripe.com/gb/newsroom/news/stripe-completes-metronome-acquisition",
+     "title": "Stripe completes Metronome acquisition",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced on 2026-01-14 that the acquisition of Metronome is complete."
+    },
+    "id": "metronome-stripe-2026",
+    "companyId": "metronome"
    },
    {
     "company": "Human Native",
@@ -32853,7 +33327,7 @@
     "buyer": "ClickHouse",
     "buyerType": "data",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -32934,6 +33408,145 @@
     },
     "id": "legacy-deal-astrotechnologycompany",
     "companyId": "astro-technology-company"
+   },
+   {
+    "company": "Lightning AI",
+    "type": "revenue",
+    "kind": "ARR",
+    "date": "2026-01-21",
+    "datePrecision": "day",
+    "period": "2026-01",
+    "valueUsdM": 500,
+    "valueText": "Combined company ARR above $500M",
+    "lowerBound": true,
+    "scope": "company",
+    "status": "observed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "Company claim; includes GPU compute revenue from Voltage Park and is not pure software ARR.",
+    "sources": [
+     {
+      "url": "https://voltagepark.com/blog/lightning-ai-voltage-park-merger-to-create-the-first-cloud-built-for-ai",
+      "title": "Lightning AI and Voltage Park Complete Merger",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Company announcement: merger completed; combined ARR grew from $18M in 2024 to over $500M."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": true,
+    "dateOrder": "2026-01-21",
+    "quarter": "2026-Q1",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://voltagepark.com/blog/lightning-ai-voltage-park-merger-to-create-the-first-cloud-built-for-ai",
+     "title": "Lightning AI and Voltage Park Complete Merger",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Company announcement: merger completed; combined ARR grew from $18M in 2024 to over $500M."
+    },
+    "id": "lightning-ai-2026-01-arr",
+    "companyId": "lightning-ai"
+   },
+   {
+    "company": "Lightning AI",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-01-21",
+    "datePrecision": "day",
+    "valueUsdM": 2500,
+    "valueText": "Combined company valued at over $2.5B",
+    "valuationBasis": "Merger valuation",
+    "lowerBound": true,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.lw.com/en/news/2026/01/latham-advises-voltage-park-in-completed-merger-with-lightning-ai",
+      "title": "Latham advises Voltage Park in completed merger with Lightning AI",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Law firm notice: the merger is complete; the combined company operates as Lightning AI and is valued at over $2.5B."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-01-21",
+    "quarter": "2026-Q1",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.lw.com/en/news/2026/01/latham-advises-voltage-park-in-completed-merger-with-lightning-ai",
+     "title": "Latham advises Voltage Park in completed merger with Lightning AI",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Law firm notice: the merger is complete; the combined company operates as Lightning AI and is valued at over $2.5B."
+    },
+    "id": "lightning-ai-2026-01-valuation",
+    "companyId": "lightning-ai"
+   },
+   {
+    "company": "Voltage Park",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-01-21",
+    "datePrecision": "day",
+    "closedDate": "2026-01-21",
+    "status": "completed",
+    "buyer": "Lightning AI",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": null,
+    "valueText": "Merger; combined company valued at over $2.5B",
+    "valueBasis": "merger",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "$2.5B is the value of the combined company, not a purchase price.",
+    "sources": [
+     {
+      "url": "https://voltagepark.com/blog/lightning-ai-voltage-park-merger-to-create-the-first-cloud-built-for-ai",
+      "title": "Lightning AI and Voltage Park Complete Merger",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Company announcement: merger completed; combined ARR grew from $18M in 2024 to over $500M."
+     },
+     {
+      "url": "https://www.lw.com/en/news/2026/01/latham-advises-voltage-park-in-completed-merger-with-lightning-ai",
+      "title": "Latham advises Voltage Park in completed merger with Lightning AI",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Law firm notice: the merger is complete; the combined company operates as Lightning AI and is valued at over $2.5B."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-01-21",
+    "quarter": "2026-Q1",
+    "completedBy": "2026-01-21",
+    "primarySource": {
+     "url": "https://voltagepark.com/blog/lightning-ai-voltage-park-merger-to-create-the-first-cloud-built-for-ai",
+     "title": "Lightning AI and Voltage Park Complete Merger",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Company announcement: merger completed; combined ARR grew from $18M in 2024 to over $500M."
+    },
+    "id": "voltage-park-lightning-2026",
+    "companyId": "voltage-park"
    },
    {
     "company": "Inferact",
@@ -33059,6 +33672,51 @@
     "id": "inferact-2026-01-seed-valuation",
     "companyId": "inferact",
     "derivedFrom": "inferact-2026-01-seed"
+   },
+   {
+    "company": "LiveKit",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-01-22",
+    "datePrecision": "day",
+    "valueUsdM": 100,
+    "valueText": "Series C of $100M at a $1B valuation",
+    "round": "Series C",
+    "valuationUsdM": 1000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://livekit.com/blog/livekit-series-c",
+      "title": "LiveKit's Series C",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Index Ventures led the $100M round at a $1B valuation."
+     }
+    ],
+    "sector": "Voice infrastructure",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-01-22",
+    "quarter": "2026-Q1",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://livekit.com/blog/livekit-series-c",
+     "title": "LiveKit's Series C",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Index Ventures led the $100M round at a $1B valuation."
+    },
+    "id": "livekit-2026-01-series-c",
+    "companyId": "livekit"
    },
    {
     "company": "LiveKit",
@@ -33453,6 +34111,52 @@
    },
    {
     "company": "ElevenLabs",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-02-04",
+    "datePrecision": "day",
+    "valueUsdM": 500,
+    "valueText": "Series D of $500M at an $11B valuation",
+    "round": "Series D",
+    "valuationUsdM": 11000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://elevenlabs.io/blog/series-d",
+      "title": "ElevenLabs raises $500M Series D at $11B valuation",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-02-04: $500M Series D at an $11B valuation, led by Sequoia."
+     }
+    ],
+    "sector": "Voice infrastructure",
+    "countries": [
+     "United Kingdom",
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-02-04",
+    "quarter": "2026-Q1",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://elevenlabs.io/blog/series-d",
+     "title": "ElevenLabs raises $500M Series D at $11B valuation",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-02-04: $500M Series D at an $11B valuation, led by Sequoia."
+    },
+    "id": "elevenlabs-2026-02-series-d",
+    "companyId": "elevenlabs"
+   },
+   {
+    "company": "ElevenLabs",
     "type": "valuation",
     "kind": "valuation",
     "date": "2026-02-04",
@@ -33599,6 +34303,96 @@
    },
    {
     "company": "Databricks",
+    "type": "funding",
+    "kind": "funding_debt",
+    "date": "2026-02-09",
+    "datePrecision": "day",
+    "valueUsdM": 2000,
+    "valueText": "About $2B of additional debt capacity",
+    "round": "Debt facility",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "Debt capacity, not counted as equity funding.",
+    "sources": [
+     {
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate",
+      "title": "Databricks completes >$7B investment",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "About $2B of additional debt capacity, led by JPMorgan Chase and others."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-02-09",
+    "quarter": "2026-Q1",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate",
+     "title": "Databricks completes >$7B investment",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "About $2B of additional debt capacity, led by JPMorgan Chase and others."
+    },
+    "id": "databricks-2026-02-debt",
+    "companyId": "databricks"
+   },
+   {
+    "company": "Databricks",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-02-09",
+    "datePrecision": "day",
+    "valueUsdM": 1000,
+    "valueText": "Series L additional close of about $1B (derived)",
+    "round": "Series L additional close",
+    "valuationUsdM": 134000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "partial",
+    "note": "About $5B total equity less the more than $4B announced in December 2025; the company did not disclose this increment separately.",
+    "sources": [
+     {
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate",
+      "title": "Databricks completes >$7B investment",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-02-09: more than $7B in total, of which about $5B equity and about $2B debt capacity, at a $134B valuation."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-02-09",
+    "quarter": "2026-Q1",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate",
+     "title": "Databricks completes >$7B investment",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-02-09: more than $7B in total, of which about $5B equity and about $2B debt capacity, at a $134B valuation."
+    },
+    "id": "databricks-2026-02-series-l-extension",
+    "companyId": "databricks"
+   },
+   {
+    "company": "Databricks",
     "type": "revenue",
     "date": "2026-02-09",
     "datePrecision": "day",
@@ -33707,7 +34501,7 @@
     "buyer": "Modular",
     "buyerType": "security_finance_compute",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -33741,6 +34535,61 @@
     },
     "id": "bentoml-modular-2026",
     "companyId": "bentoml-modular"
+   },
+   {
+    "company": "Tavily",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-02-10",
+    "datePrecision": "day",
+    "closedDate": "2026-02-19",
+    "status": "completed",
+    "buyer": "Nebius",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": 189.7,
+    "valueText": "$189.7M (fair value of consideration, Form 6-K)",
+    "valueBasis": "purchase consideration",
+    "scope": "company",
+    "sourceBasis": "regulatory",
+    "confidence": "verified",
+    "note": "Media reported $275M; the contingent payment of up to $67.3M is treated as compensation and is outside the consideration.",
+    "sources": [
+     {
+      "url": "https://nebius.com/newsroom/nebius-announces-agreement-to-acquire-tavily-to-add-agentic-search-to-its-ai-cloud-platform",
+      "title": "Nebius announces agreement to acquire Tavily",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Agreement announced 2026-02-10."
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm",
+      "title": "Nebius Form 6-K, Q1 2026",
+      "kind": "regulatory",
+      "accessed": "2026-12-21",
+      "evidence": "Acquired 100% of Tavily on 2026-02-19; fair value of consideration $189.7M (cash $177.2M), plus up to $67.3M contingent on performance and retention."
+     }
+    ],
+    "sector": "Retrieval and knowledge processing",
+    "countries": [
+     "United States",
+     "Israel",
+     "United Arab Emirates"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-02-10",
+    "quarter": "2026-Q1",
+    "completedBy": "2026-02-19",
+    "primarySource": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331xex99d2.htm",
+     "title": "Nebius Form 6-K, Q1 2026",
+     "kind": "regulatory",
+     "accessed": "2026-12-21",
+     "evidence": "Acquired 100% of Tavily on 2026-02-19; fair value of consideration $189.7M (cash $177.2M), plus up to $67.3M contingent on performance and retention."
+    },
+    "id": "tavily-nebius-2026",
+    "companyId": "tavily"
    },
    {
     "company": "Anthropic",
@@ -33891,7 +34740,7 @@
     "buyer": "Baseten",
     "buyerType": "security_finance_compute",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "team",
     "sources": [
@@ -34219,6 +35068,51 @@
     "derivedFrom": "temporal-2026-02-series-d"
    },
    {
+    "company": "World Labs",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-02-18",
+    "datePrecision": "day",
+    "valueUsdM": 1000,
+    "valueText": "$1B of new funding",
+    "round": "Undisclosed equity",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "The company did not disclose a valuation.",
+    "sources": [
+     {
+      "url": "https://www.worldlabs.ai/blog/funding-2026",
+      "title": "World Labs Announces New Funding",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-02-18: $1B raised from investors including AMD, Autodesk, Emerson Collective, Fidelity and NVIDIA."
+     }
+    ],
+    "sector": "Training data and RL environments",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-02-18",
+    "quarter": "2026-Q1",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.worldlabs.ai/blog/funding-2026",
+     "title": "World Labs Announces New Funding",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-02-18: $1B raised from investors including AMD, Autodesk, Emerson Collective, Fidelity and NVIDIA."
+    },
+    "id": "world-labs-2026-02-round",
+    "companyId": "world-labs"
+   },
+   {
     "company": "Vercept",
     "type": "acquisition",
     "kind": "acquisition",
@@ -34310,6 +35204,57 @@
     },
     "id": "expanded-nango-2026-03-funding-22",
     "companyId": "nango"
+   },
+   {
+    "company": "Traceloop",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-03-02",
+    "datePrecision": "day",
+    "closedDate": null,
+    "status": "completed",
+    "buyer": "ServiceNow",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": null,
+    "valueText": "Undisclosed; media estimate of $60M-$80M",
+    "valueBasis": "undisclosed",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "partial",
+    "note": "No separate legal closing date was found.",
+    "sources": [
+     {
+      "url": "https://www.calcalistech.com/ctechnews/article/sjghwiqf11e",
+      "title": "ServiceNow buys Traceloop in $60-$80 million deal",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Reported 2026-03-02: ServiceNow bought Traceloop for an estimated $60M-$80M."
+     },
+     {
+      "url": "https://www.traceloop.com/blog",
+      "title": "Traceloop is joining ServiceNow",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "The company blog confirmed in March 2026 that it is joining ServiceNow."
+     }
+    ],
+    "completedBy": "2026-03-31",
+    "sector": "Evaluation and observability",
+    "countries": [],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-03-02",
+    "quarter": "2026-Q1",
+    "primarySource": {
+     "url": "https://www.calcalistech.com/ctechnews/article/sjghwiqf11e",
+     "title": "ServiceNow buys Traceloop in $60-$80 million deal",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Reported 2026-03-02: ServiceNow bought Traceloop for an estimated $60M-$80M."
+    },
+    "id": "traceloop-servicenow-2026",
+    "companyId": "traceloop"
    },
    {
     "company": "WorkOS",
@@ -34406,6 +35351,102 @@
     "id": "workos-2026-series-c-valuation",
     "companyId": "workos",
     "derivedFrom": "workos-2026-series-c"
+   },
+   {
+    "company": "Helicone",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-03-03",
+    "datePrecision": "day",
+    "closedDate": null,
+    "status": "completed",
+    "buyer": "Mintlify",
+    "buyerType": "model",
+    "valueUsdM": null,
+    "valueText": "Undisclosed",
+    "valueBasis": "undisclosed",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.mintlify.com/blog/mintlify-acquires-helicone",
+      "title": "Mintlify acquires Helicone",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Acquisition announced 2026-03-03; the team joined Mintlify and the product moved to maintenance mode."
+     }
+    ],
+    "completedBy": "2026-03-31",
+    "sector": "Model routing and gateways",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-03-03",
+    "quarter": "2026-Q1",
+    "primarySource": {
+     "url": "https://www.mintlify.com/blog/mintlify-acquires-helicone",
+     "title": "Mintlify acquires Helicone",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Acquisition announced 2026-03-03; the team joined Mintlify and the product moved to maintenance mode."
+    },
+    "id": "helicone-mintlify-2026",
+    "companyId": "helicone"
+   },
+   {
+    "company": "Promptfoo",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-03-09",
+    "datePrecision": "day",
+    "closedDate": null,
+    "status": "signed",
+    "buyer": "OpenAI",
+    "buyerType": "model",
+    "valueUsdM": null,
+    "valueText": "Undisclosed",
+    "valueBasis": "undisclosed",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "No closing announcement found; kept as signed.",
+    "sources": [
+     {
+      "url": "https://openai.com/index/openai-to-acquire-promptfoo/",
+      "title": "OpenAI to acquire Promptfoo",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Acquisition announced 2026-03-09; the technology goes into OpenAI Frontier."
+     },
+     {
+      "url": "https://www.promptfoo.dev/blog/",
+      "title": "Promptfoo is joining OpenAI",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Promptfoo has agreed to be acquired by OpenAI; the open-source project continues."
+     }
+    ],
+    "sector": "Evaluation and observability",
+    "countries": [],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-03-09",
+    "quarter": "2026-Q1",
+    "primarySource": {
+     "url": "https://openai.com/index/openai-to-acquire-promptfoo/",
+     "title": "OpenAI to acquire Promptfoo",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Acquisition announced 2026-03-09; the technology goes into OpenAI Frontier."
+    },
+    "id": "promptfoo-openai-2026",
+    "companyId": "promptfoo"
    },
    {
     "company": "Nebius",
@@ -34894,6 +35935,144 @@
     },
     "id": "public-turbopuffer-2026-03-annualized_revenue",
     "companyId": "turbopuffer"
+   },
+   {
+    "company": "fal",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-04",
+    "datePrecision": "month",
+    "valueUsdM": 350,
+    "valueText": "Series E of $350M at an $8B valuation",
+    "round": "Series E",
+    "valuationUsdM": 8000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "media_report",
+    "confidence": "partial",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+      "title": "fal raises $1.3B at a $16B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "The April Series E was led by Sequoia: $350M at an $8B valuation, made public only in November."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-04-01",
+    "quarter": "2026-Q2",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+     "title": "fal raises $1.3B at a $16B valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "The April Series E was led by Sequoia: $350M at an $8B valuation, made public only in November."
+    },
+    "id": "fal-2026-04-series-e",
+    "companyId": "fal"
+   },
+   {
+    "company": "fal",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-04",
+    "datePrecision": "month",
+    "valueUsdM": 8000,
+    "valueText": "Series E disclosed valuation",
+    "round": "Series E",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "media_report",
+    "confidence": "partial",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+      "title": "fal raises $1.3B at a $16B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "The April Series E was led by Sequoia: $350M at an $8B valuation, made public only in November."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-04-01",
+    "quarter": "2026-Q2",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+     "title": "fal raises $1.3B at a $16B valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "The April Series E was led by Sequoia: $350M at an $8B valuation, made public only in November."
+    },
+    "valuationBasis": "Funding-round valuation; pre-money / post-money not inferred where unspecified",
+    "id": "fal-2026-04-series-e-valuation",
+    "companyId": "fal",
+    "derivedFrom": "fal-2026-04-series-e"
+   },
+   {
+    "company": "Galileo",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-04-09",
+    "datePrecision": "day",
+    "closedDate": "2026-05-22",
+    "status": "completed",
+    "buyer": "Cisco",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": null,
+    "valueText": "Undisclosed",
+    "valueBasis": "undisclosed",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://blogs.cisco.com/news/cisco-announces-the-intent-to-acquire-galileo",
+      "title": "Cisco Announces Intent to Acquire Galileo",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Intent announced 2026-04-09; the page was updated on 2026-05-22 to say the acquisition is complete."
+     }
+    ],
+    "sector": "Evaluation and observability",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-04-09",
+    "quarter": "2026-Q2",
+    "completedBy": "2026-05-22",
+    "primarySource": {
+     "url": "https://blogs.cisco.com/news/cisco-announces-the-intent-to-acquire-galileo",
+     "title": "Cisco Announces Intent to Acquire Galileo",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Intent announced 2026-04-09; the page was updated on 2026-05-22 to say the acquisition is complete."
+    },
+    "id": "galileo-cisco-2026",
+    "companyId": "galileo"
    },
    {
     "company": "Mastra",
@@ -35564,6 +36743,50 @@
     "derivedFrom": "radixark-2026-05-seed"
    },
    {
+    "company": "Statsig",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-05-05",
+    "datePrecision": "day",
+    "closedDate": "2026-05-05",
+    "status": "completed",
+    "buyer": "Amplitude",
+    "buyerType": "data",
+    "valueUsdM": null,
+    "valueText": "Undisclosed",
+    "valueBasis": "undisclosed",
+    "scope": "product",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.statsig.com/blog/openai-acquisition",
+      "title": "Statsig is joining OpenAI (updated note)",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Updated note: Amplitude acquired Statsig on 2026-05-05; the original team stayed at OpenAI while the product, brand and customers moved."
+     }
+    ],
+    "sector": "Unclassified candidates",
+    "countries": [],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-05-05",
+    "quarter": "2026-Q2",
+    "completedBy": "2026-05-05",
+    "primarySource": {
+     "url": "https://www.statsig.com/blog/openai-acquisition",
+     "title": "Statsig is joining OpenAI (updated note)",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Updated note: Amplitude acquired Statsig on 2026-05-05; the original team stayed at OpenAI while the product, brand and customers moved."
+    },
+    "id": "statsig-amplitude-2026",
+    "companyId": "statsig"
+   },
+   {
     "company": "WorkOS",
     "type": "revenue",
     "date": "2026-05-07",
@@ -35803,6 +37026,51 @@
     "companyId": "vapi"
    },
    {
+    "company": "Cerebras",
+    "type": "funding",
+    "kind": "funding_ipo",
+    "date": "2026-05-15",
+    "datePrecision": "day",
+    "valueUsdM": 6380,
+    "valueText": "IPO gross proceeds of about $6.38B including the over-allotment",
+    "round": "IPO",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "Public offering, not counted as private equity funding.",
+    "sources": [
+     {
+      "url": "https://www.cerebras.ai/press-release/cerebras-systems-announces-closing-of-initial-public-offering",
+      "title": "Cerebras Systems Announces Closing of Initial Public Offering",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Listed on Nasdaq (CBRS) on 2026-05-14 and closed on 05-15: 34.5M shares sold, gross proceeds of about $6.38B."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-05-15",
+    "quarter": "2026-Q2",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.cerebras.ai/press-release/cerebras-systems-announces-closing-of-initial-public-offering",
+     "title": "Cerebras Systems Announces Closing of Initial Public Offering",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Listed on Nasdaq (CBRS) on 2026-05-14 and closed on 05-15: 34.5M shares sold, gross proceeds of about $6.38B."
+    },
+    "id": "cerebras-2026-05-ipo",
+    "companyId": "cerebras"
+   },
+   {
     "company": "Stainless",
     "type": "acquisition",
     "date": "2026-05-18",
@@ -35812,7 +37080,7 @@
     "buyer": "Anthropic",
     "buyerType": "model",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -36579,6 +37847,104 @@
     "companyId": "supabase"
    },
    {
+    "company": "Supabase",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-06-04",
+    "datePrecision": "day",
+    "valueUsdM": 500,
+    "valueText": "Series F of $500M at a $10.5B valuation",
+    "round": "Series F",
+    "valuationUsdM": 10500,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.cnbc.com/2026/06/04/database-startup-supabase-raises-500-million-10point5-billion-valuation.html",
+      "title": "Supabase raises $500 million at $10.5 billion valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-06-04: $500M at a $10.5B valuation, led by GIC."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-06-04",
+    "quarter": "2026-Q2",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.cnbc.com/2026/06/04/database-startup-supabase-raises-500-million-10point5-billion-valuation.html",
+     "title": "Supabase raises $500 million at $10.5 billion valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-06-04: $500M at a $10.5B valuation, led by GIC."
+    },
+    "id": "supabase-2026-06-series-f",
+    "companyId": "supabase"
+   },
+   {
+    "company": "Orb",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-06-11",
+    "datePrecision": "day",
+    "closedDate": "2026-07-01",
+    "status": "completed",
+    "buyer": "Adyen",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": 335,
+    "valueText": "$335M in cash",
+    "valueBasis": "transaction value",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.adyen.com/press-and-media/jtrg4qd7j3p4rj",
+      "title": "Adyen to acquire Orb",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Agreement signed 2026-06-11; total consideration of $335M, financed from available cash."
+     },
+     {
+      "url": "https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates",
+      "title": "Adyen closes Talon.One and Orb acquisitions",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Closed on 2026-07-01."
+     }
+    ],
+    "sector": "Payments and commerce infrastructure",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-06-11",
+    "quarter": "2026-Q2",
+    "completedBy": "2026-07-01",
+    "primarySource": {
+     "url": "https://www.adyen.com/press-and-media/jtrg4qd7j3p4rj",
+     "title": "Adyen to acquire Orb",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Agreement signed 2026-06-11; total consideration of $335M, financed from available cash."
+    },
+    "id": "orb-adyen-2026",
+    "companyId": "orb"
+   },
+   {
     "company": "Arcade",
     "type": "funding",
     "date": "2026-06-12",
@@ -36969,6 +38335,59 @@
     },
     "id": "expanded-runpod-2026-06-24-funding-33",
     "companyId": "runpod"
+   },
+   {
+    "company": "Modular",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-06-24",
+    "datePrecision": "day",
+    "closedDate": "2026-07-28",
+    "status": "completed",
+    "buyer": "Qualcomm",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": 3100,
+    "valueText": "About $3.1B (Form 10-Q, closing-date share price; about $3.9B at announcement)",
+    "valueBasis": "transaction value",
+    "scope": "company",
+    "sourceBasis": "regulatory",
+    "confidence": "verified",
+    "note": "The two figures differ because of the share price. About 4M of the shares carry a four-year service condition.",
+    "sources": [
+     {
+      "url": "https://modular.com/blog/qualcomm-to-acquire-modular",
+      "title": "Qualcomm to Acquire Modular",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "All-stock acquisition of Modular announced 2026-06-24."
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000086/qcom-20260628.htm",
+      "title": "Qualcomm Form 10-Q, quarter ended June 28, 2026",
+      "kind": "regulatory",
+      "accessed": "2026-12-21",
+      "evidence": "Completed on 2026-07-28; about $3.1B at the closing-date share price, consisting mainly of 18M newly issued shares."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-06-24",
+    "quarter": "2026-Q2",
+    "completedBy": "2026-07-28",
+    "primarySource": {
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000086/qcom-20260628.htm",
+     "title": "Qualcomm Form 10-Q, quarter ended June 28, 2026",
+     "kind": "regulatory",
+     "accessed": "2026-12-21",
+     "evidence": "Completed on 2026-07-28; about $3.1B at the closing-date share price, consisting mainly of 18M newly issued shares."
+    },
+    "id": "modular-qualcomm-2026",
+    "companyId": "modular"
    },
    {
     "company": "Patronus AI",
@@ -37418,7 +38837,7 @@
     "period": "As of funding announcement",
     "valueText": "Series C funding of $800M",
     "round": "Series C",
-    "valuationUsdM": null,
+    "valuationUsdM": 8300,
     "lowerBound": false,
     "scope": "company",
     "product": null,
@@ -37430,10 +38849,18 @@
       "kind": "company",
       "accessed": "2026-11-01",
       "evidence": "Company announcement discloses a single round of $800M; valuation undisclosed."
+     },
+     {
+      "url": "https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800m-leaps-to-8-3b-valuation",
+      "title": "Together AI raises $800M, leaps to $8.3B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Reported 2026-07-01: $800M Series C at an $8.3B valuation."
      }
     ],
     "confidence": "verified",
     "note": "The media's $8.3B valuation is not entered as the official primary value; strategic compute deployment commitments are not added to this round's equity amount.",
+    "valuationBasis": "Media-reported valuation of $8.3B; pre- or post-money not stated",
     "sector": "Compute, training and inference",
     "countries": [
      "United States",
@@ -37442,7 +38869,7 @@
      "United Kingdom"
     ],
     "capitalProfile": "software_service",
-    "sourceBasis": "company_disclosed",
+    "sourceBasis": "media_report",
     "countableFunding": true,
     "numericRevenue": false,
     "dateOrder": "2026-07-01",
@@ -37457,6 +38884,65 @@
     },
     "id": "together-ai-2026-07-series-c",
     "companyId": "together-ai"
+   },
+   {
+    "company": "Together AI",
+    "type": "valuation",
+    "date": "2026-07-01",
+    "datePrecision": "day",
+    "valueUsdM": 8300,
+    "kind": "valuation",
+    "period": "As of funding announcement",
+    "valueText": "Series C disclosed valuation",
+    "round": "Series C",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "product": null,
+    "status": "disclosed",
+    "sources": [
+     {
+      "url": "https://www.together.ai/blog/announcing-our-series-c",
+      "title": "Together AI Series C announcement",
+      "kind": "company",
+      "accessed": "2026-11-01",
+      "evidence": "Company announcement discloses a single round of $800M; valuation undisclosed."
+     },
+     {
+      "url": "https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800m-leaps-to-8-3b-valuation",
+      "title": "Together AI raises $800M, leaps to $8.3B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Reported 2026-07-01: $800M Series C at an $8.3B valuation."
+     }
+    ],
+    "confidence": "verified",
+    "note": "The media's $8.3B valuation is not entered as the official primary value; strategic compute deployment commitments are not added to this round's equity amount.",
+    "valuationBasis": "Media-reported valuation of $8.3B; pre- or post-money not stated",
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States",
+     "Netherlands",
+     "India",
+     "United Kingdom"
+    ],
+    "capitalProfile": "software_service",
+    "sourceBasis": "media_report",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-07-01",
+    "quarter": "2026-Q3",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.together.ai/blog/announcing-our-series-c",
+     "title": "Together AI Series C announcement",
+     "kind": "company",
+     "accessed": "2026-11-01",
+     "evidence": "Company announcement discloses a single round of $800M; valuation undisclosed."
+    },
+    "id": "together-ai-2026-07-series-c-valuation",
+    "companyId": "together-ai",
+    "derivedFrom": "together-ai-2026-07-series-c"
    },
    {
     "company": "Bespoke Labs",
@@ -37673,7 +39159,7 @@
     "buyer": "Mercor",
     "buyerType": "data",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -38059,6 +39545,52 @@
     "companyId": "copula-lab"
    },
    {
+    "company": "Zenity",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-08-03",
+    "datePrecision": "day",
+    "valueUsdM": 125,
+    "valueText": "Series C $125M",
+    "round": "Series C",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "One report says about $10M of the round was share sales by employees and founders.",
+    "sources": [
+     {
+      "url": "https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/",
+      "title": "Zenity Raises $125 Million in Series C Funding",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-08-03: $125M Series C led by Norwest, valuation undisclosed."
+     }
+    ],
+    "sector": "Security, identity and governance",
+    "countries": [
+     "United States",
+     "Israel"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-08-03",
+    "quarter": "2026-Q3",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/",
+     "title": "Zenity Raises $125 Million in Series C Funding",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-08-03: $125M Series C led by Norwest, valuation undisclosed."
+    },
+    "id": "zenity-2026-08-series-c",
+    "companyId": "zenity"
+   },
+   {
     "company": "Smithery",
     "type": "acquisition",
     "date": "2026-08-05",
@@ -38068,7 +39600,7 @@
     "buyer": "Arcade.dev",
     "buyerType": "security_finance_compute",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -38160,7 +39692,7 @@
     "buyer": "Databricks",
     "buyerType": "data",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -38256,6 +39788,51 @@
     },
     "id": "arize-dynatrace-2026",
     "companyId": "arize-ai"
+   },
+   {
+    "company": "Databricks",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-08-13",
+    "datePrecision": "day",
+    "valueUsdM": 5000,
+    "valueText": "$5B raised at a $190B valuation",
+    "round": "Strategic financing",
+    "valuationUsdM": 190000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/08/13/databricks-raises-another-5b-annualized-revenue-tops-7b/",
+      "title": "Databricks raises $5B more after annualized revenue tops $7B",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-08-13: $5B at a $190B valuation, led by Coatue, Blackstone, MGX, T. Rowe Price and Sixth Street Growth."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-08-13",
+    "quarter": "2026-Q3",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/08/13/databricks-raises-another-5b-annualized-revenue-tops-7b/",
+     "title": "Databricks raises $5B more after annualized revenue tops $7B",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-08-13: $5B at a $190B valuation, led by Coatue, Blackstone, MGX, T. Rowe Price and Sixth Street Growth."
+    },
+    "id": "databricks-2026-08-strategic",
+    "companyId": "databricks"
    },
    {
     "company": "Databricks",
@@ -38458,12 +40035,12 @@
     "type": "acquisition",
     "date": "2026-08-19",
     "datePrecision": "day",
-    "closedDate": null,
-    "status": "signed",
+    "closedDate": "2026-11-10",
+    "status": "completed",
     "buyer": "Stripe",
     "buyerType": "security_finance_compute",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -38473,20 +40050,28 @@
       "kind": "company",
       "accessed": "2026-11-01",
       "evidence": "2026-08-19: officially confirmed \"agreed to acquire\"; no announcement of global closing seen as of the verification date."
+     },
+     {
+      "url": "https://aitoolranked.com/news/stripe-completes-openrouter-acquisition",
+      "title": "Stripe completes OpenRouter acquisition",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Stripe posted on 2026-11-10: \"OpenRouter is now part of Stripe.\""
      }
     ],
     "confidence": "verified",
-    "note": "Kept as signed, pending closing; the media's $7–8B estimate is not used. Supplementary source: Stripe agreed to acquire OpenRouter, a multi-model routing and aggregation platform.",
+    "note": "Completed 2026-11-10. Neither side disclosed a price; media reports range from over $7B to about $10B and are not used. Supplementary source: Stripe agreed to acquire OpenRouter, a multi-model routing and aggregation platform.",
     "sector": "Model routing and gateways",
     "countries": [
      "United States"
     ],
     "capitalProfile": "software_service",
-    "sourceBasis": "company_disclosed",
+    "sourceBasis": "media_report",
     "countableFunding": false,
     "numericRevenue": false,
     "dateOrder": "2026-08-19",
     "quarter": "2026-Q3",
+    "completedBy": "2026-11-10",
     "primarySource": {
      "url": "https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter",
      "title": "Stripe agrees to acquire OpenRouter",
@@ -39095,7 +40680,7 @@
     "buyer": "Baseten",
     "buyerType": "security_finance_compute",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -39407,6 +40992,99 @@
     "id": "temporal-2026-09-series-e-valuation",
     "companyId": "temporal",
     "derivedFrom": "temporal-2026-09-series-e"
+   },
+   {
+    "company": "Crusoe",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-09-17",
+    "datePrecision": "day",
+    "valueUsdM": 3900,
+    "valueText": "Series F of $3.9B at a $30.9B post-money valuation",
+    "round": "Series F",
+    "valuationUsdM": 30900,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "The announcement covers an initial closing; $3.9B is the expected full round and the amount received was not disclosed.",
+    "sources": [
+     {
+      "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+      "title": "Crusoe Raises $3.9 Billion Series F",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "The company announced the initial closing of its anticipated $3.9B Series F at a $30.9B post-money valuation, co-led by Atreides, Mubadala Capital and Valor."
+     }
+    ],
+    "valuationBasis": "Post-money valuation",
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "asset_heavy",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-09-17",
+    "quarter": "2026-Q3",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+     "title": "Crusoe Raises $3.9 Billion Series F",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "The company announced the initial closing of its anticipated $3.9B Series F at a $30.9B post-money valuation, co-led by Atreides, Mubadala Capital and Valor."
+    },
+    "id": "crusoe-2026-09-series-f",
+    "companyId": "crusoe"
+   },
+   {
+    "company": "Crusoe",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-09-17",
+    "datePrecision": "day",
+    "valueUsdM": 30900,
+    "valueText": "Series F disclosed valuation",
+    "round": "Series F",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "The announcement covers an initial closing; $3.9B is the expected full round and the amount received was not disclosed.",
+    "sources": [
+     {
+      "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+      "title": "Crusoe Raises $3.9 Billion Series F",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "The company announced the initial closing of its anticipated $3.9B Series F at a $30.9B post-money valuation, co-led by Atreides, Mubadala Capital and Valor."
+     }
+    ],
+    "valuationBasis": "Post-money valuation",
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "asset_heavy",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-09-17",
+    "quarter": "2026-Q3",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding",
+     "title": "Crusoe Raises $3.9 Billion Series F",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "The company announced the initial closing of its anticipated $3.9B Series F at a $30.9B post-money valuation, co-led by Atreides, Mubadala Capital and Valor."
+    },
+    "id": "crusoe-2026-09-series-f-valuation",
+    "companyId": "crusoe",
+    "derivedFrom": "crusoe-2026-09-series-f"
    },
    {
     "company": "CoreWeave",
@@ -39799,6 +41477,98 @@
     "companyId": "firecrawl"
    },
    {
+    "company": "micro1",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-09-23",
+    "datePrecision": "day",
+    "valueUsdM": 100,
+    "valueText": "Series B above $100M at a $4B valuation",
+    "round": "Series B",
+    "valuationUsdM": 4000,
+    "lowerBound": true,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "media_report",
+    "confidence": "partial",
+    "note": "The amount is a media figure; the company announcement of 2026-10-12 confirmed only the valuation.",
+    "sources": [
+     {
+      "url": "https://www.forbes.com.au/news/uncategorized/this-25-year-old-raised-us100-million-for-his-ai-startup-at-a-us4-billion-valuation/",
+      "title": "This 25-year-old raised US$100 million for his AI startup",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Forbes reported on 2026-09-23 a round of more than $100M at a $4B valuation."
+     }
+    ],
+    "sector": "Training data and RL environments",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-09-23",
+    "quarter": "2026-Q3",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.forbes.com.au/news/uncategorized/this-25-year-old-raised-us100-million-for-his-ai-startup-at-a-us4-billion-valuation/",
+     "title": "This 25-year-old raised US$100 million for his AI startup",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Forbes reported on 2026-09-23 a round of more than $100M at a $4B valuation."
+    },
+    "id": "micro1-2026-09-series-b",
+    "companyId": "micro1"
+   },
+   {
+    "company": "micro1",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-09-23",
+    "datePrecision": "day",
+    "valueUsdM": 4000,
+    "valueText": "Series B disclosed valuation",
+    "round": "Series B",
+    "valuationUsdM": null,
+    "lowerBound": true,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "media_report",
+    "confidence": "partial",
+    "note": "The amount is a media figure; the company announcement of 2026-10-12 confirmed only the valuation.",
+    "sources": [
+     {
+      "url": "https://www.forbes.com.au/news/uncategorized/this-25-year-old-raised-us100-million-for-his-ai-startup-at-a-us4-billion-valuation/",
+      "title": "This 25-year-old raised US$100 million for his AI startup",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Forbes reported on 2026-09-23 a round of more than $100M at a $4B valuation."
+     }
+    ],
+    "sector": "Training data and RL environments",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-09-23",
+    "quarter": "2026-Q3",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.forbes.com.au/news/uncategorized/this-25-year-old-raised-us100-million-for-his-ai-startup-at-a-us4-billion-valuation/",
+     "title": "This 25-year-old raised US$100 million for his AI startup",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Forbes reported on 2026-09-23 a round of more than $100M at a $4B valuation."
+    },
+    "valuationBasis": "Funding-round valuation; pre-money / post-money not inferred where unspecified",
+    "id": "micro1-2026-09-series-b-valuation",
+    "companyId": "micro1",
+    "derivedFrom": "micro1-2026-09-series-b"
+   },
+   {
     "company": "Arcade",
     "type": "funding",
     "date": "2026-09-28",
@@ -39844,6 +41614,59 @@
     },
     "id": "arcade-2026-cisco-extension",
     "companyId": "arcade"
+   },
+   {
+    "company": "World Labs",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-09-28",
+    "datePrecision": "day",
+    "closedDate": "2026-11-16",
+    "status": "completed",
+    "buyer": "AMD",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": 8200,
+    "valueText": "$8.2B",
+    "valueBasis": "transaction value",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+      "title": "AMD Completes Acquisition of World Labs",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Completion announced 2026-11-16; Fei-Fei Li joins AMD as executive vice president and chief scientist."
+     },
+     {
+      "url": "https://techcrunch.com/2026/09/28/amd-will-acquire-fei-fei-lis-world-labs-for-8-2-billion/",
+      "title": "AMD will acquire Fei-Fei Li's World Labs for $8.2B",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "The two companies announced on 2026-09-28 that AMD would acquire World Labs for $8.2B."
+     }
+    ],
+    "sector": "Training data and RL environments",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-09-28",
+    "quarter": "2026-Q3",
+    "completedBy": "2026-11-16",
+    "primarySource": {
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+     "title": "AMD Completes Acquisition of World Labs",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Completion announced 2026-11-16; Fei-Fei Li joins AMD as executive vice president and chief scientist."
+    },
+    "id": "world-labs-amd-2026",
+    "companyId": "world-labs"
    },
    {
     "company": "Humanlaya",
@@ -40185,6 +42008,96 @@
     },
     "id": "halluminate-2026-series-a",
     "companyId": "halluminate"
+   },
+   {
+    "company": "Supabase",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-10-02",
+    "datePrecision": "day",
+    "valueUsdM": 150,
+    "valueText": "$150M of new funding; no new valuation disclosed",
+    "round": "Series F extension",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "partial",
+    "note": "Reports differ on the nature of the round; some call it a Series F extension.",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/",
+      "title": "Supabase raises $150M, acquires Turso",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "2026-10-02: $150M led by GIC with CapitalG, IronArc and SquarePeg; the Turso acquisition was announced the same day."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-10-02",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/10/02/database-startup-supabase-raises-150m-acquires-turso/",
+     "title": "Supabase raises $150M, acquires Turso",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "2026-10-02: $150M led by GIC with CapitalG, IronArc and SquarePeg; the Turso acquisition was announced the same day."
+    },
+    "id": "supabase-2026-10-extension",
+    "companyId": "supabase"
+   },
+   {
+    "company": "Turso",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-10-02",
+    "datePrecision": "day",
+    "closedDate": null,
+    "status": "signed",
+    "buyer": "Supabase",
+    "buyerType": "data",
+    "valueUsdM": null,
+    "valueText": "Undisclosed",
+    "valueBasis": "undisclosed",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "No closing announcement found as of 2026-12-21.",
+    "sources": [
+     {
+      "url": "https://supabase.com/blog/supabase-is-acquiring-turso",
+      "title": "Supabase is acquiring Turso",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-10-02 that Supabase is acquiring Turso."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-10-02",
+    "quarter": "2026-Q4",
+    "primarySource": {
+     "url": "https://supabase.com/blog/supabase-is-acquiring-turso",
+     "title": "Supabase is acquiring Turso",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-10-02 that Supabase is acquiring Turso."
+    },
+    "id": "turso-supabase-2026",
+    "companyId": "turso"
    },
    {
     "company": "Deno",
@@ -40819,7 +42732,7 @@
     "buyer": "Replit",
     "buyerType": "model",
     "valueUsdM": null,
-    "valueText": "Not officially disclosed",
+    "valueText": "Undisclosed",
     "valueBasis": "undisclosed",
     "scope": "company",
     "sources": [
@@ -41457,7 +43370,7 @@
       "evidence": "Candidate pool entry for Applied Compute: third-party total raised (USD) field = 150000000; kept on the original directory basis."
      }
     ],
-    "sector": "Training data and RL environments",
+    "sector": "Compute, training and inference",
     "countries": [],
     "capitalProfile": "software_service",
     "countableFunding": false,
@@ -42284,7 +44197,7 @@
       "evidence": "Candidate pool entry for Ceramic: third-party total raised (USD) field = 30000000; kept on the original directory basis."
      }
     ],
-    "sector": "Browser and computer use",
+    "sector": "Data platforms and databases",
     "countries": [
      "United States"
     ],
@@ -42867,7 +44780,7 @@
       "evidence": "Candidate pool entry for Dagster: third-party total raised (USD) field = 49220000; kept on the original directory basis."
      }
     ],
-    "sector": "Data platforms and databases",
+    "sector": "Durable execution and orchestration",
     "countries": [
      "United States"
     ],
@@ -48341,7 +50254,7 @@
       "evidence": "Candidate pool entry for Prefect: third-party total raised (USD) field = 46090000; kept on the original directory basis."
      }
     ],
-    "sector": "Data platforms and databases",
+    "sector": "Durable execution and orchestration",
     "countries": [
      "United States"
     ],
@@ -50678,7 +52591,7 @@
       "evidence": "Candidate pool entry for Tollbit: third-party total raised (USD) field = 31000000; kept on the original directory basis."
      }
     ],
-    "sector": "Browser and computer use",
+    "sector": "Payments and commerce infrastructure",
     "countries": [
      "United States"
     ],
@@ -50999,7 +52912,7 @@
       "evidence": "Candidate pool entry for Union.ai: third-party total raised (USD) field = 38100000; kept on the original directory basis."
      }
     ],
-    "sector": "Data platforms and databases",
+    "sector": "Durable execution and orchestration",
     "countries": [
      "United States"
     ],
@@ -51843,6 +53756,94 @@
     "companyId": "baseten"
    },
    {
+    "company": "Applied Compute",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-11",
+    "datePrecision": "month",
+    "valueUsdM": 350,
+    "valueText": "$350M raised at a $3.25B valuation",
+    "round": "Undisclosed equity",
+    "valuationUsdM": 3250,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "media_report",
+    "confidence": "partial",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://thenextweb.com/news/palo-alto-networks-applied-compute-4-5bn-open-weight-ai",
+      "title": "Palo Alto Networks to buy Applied Compute for $4.5bn",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Citing the WSJ: $350M raised earlier in November at a $3.25B valuation, with run-rate revenue of $100M."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-01",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://thenextweb.com/news/palo-alto-networks-applied-compute-4-5bn-open-weight-ai",
+     "title": "Palo Alto Networks to buy Applied Compute for $4.5bn",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Citing the WSJ: $350M raised earlier in November at a $3.25B valuation, with run-rate revenue of $100M."
+    },
+    "id": "applied-compute-2026-11-round",
+    "companyId": "applied-compute"
+   },
+   {
+    "company": "Applied Compute",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-11",
+    "datePrecision": "month",
+    "valueUsdM": 3250,
+    "valueText": "Undisclosed equity disclosed valuation",
+    "round": "Undisclosed equity",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "media_report",
+    "confidence": "partial",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://thenextweb.com/news/palo-alto-networks-applied-compute-4-5bn-open-weight-ai",
+      "title": "Palo Alto Networks to buy Applied Compute for $4.5bn",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Citing the WSJ: $350M raised earlier in November at a $3.25B valuation, with run-rate revenue of $100M."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-01",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://thenextweb.com/news/palo-alto-networks-applied-compute-4-5bn-open-weight-ai",
+     "title": "Palo Alto Networks to buy Applied Compute for $4.5bn",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Citing the WSJ: $350M raised earlier in November at a $3.25B valuation, with run-rate revenue of $100M."
+    },
+    "valuationBasis": "Funding-round valuation; pre-money / post-money not inferred where unspecified",
+    "id": "applied-compute-2026-11-round-valuation",
+    "companyId": "applied-compute",
+    "derivedFrom": "applied-compute-2026-11-round"
+   },
+   {
     "company": "Copula Lab",
     "type": "usage",
     "kind": "usage",
@@ -51883,53 +53884,6 @@
     },
     "id": "copula-2026-11-product-scope",
     "companyId": "copula-lab"
-   },
-   {
-    "company": "RunPod",
-    "type": "revenue",
-    "kind": "ARR",
-    "date": "2026",
-    "datePrecision": "year",
-    "publishedDate": null,
-    "period": "2026",
-    "valueUsdM": 120,
-    "valueText": "$120M ARR",
-    "scope": "company",
-    "status": "observed",
-    "sourceBasis": "company_disclosed",
-    "confidence": "partial",
-    "lowerBound": true,
-    "sources": [
-     {
-      "url": "https://www.runpod.io/blog/a-note-to-the-developers-who-built-runpod-with-us",
-      "title": "RunPod developer letter",
-      "kind": "company",
-      "publishedDate": null,
-      "accessed": "2026-11-01",
-      "evidence": "The company page discloses more than $120M ARR and more than 1 million developers."
-     }
-    ],
-    "note": "ARR as termed on the company page; this entry is a 2026 page disclosure; no specific observation month is fabricated.",
-    "sector": "Compute, training and inference",
-    "countries": [
-     "United States"
-    ],
-    "capitalProfile": "software_service",
-    "countableFunding": false,
-    "numericRevenue": true,
-    "dateOrder": "2026-11-01",
-    "quarter": null,
-    "buyerType": null,
-    "primarySource": {
-     "url": "https://www.runpod.io/blog/a-note-to-the-developers-who-built-runpod-with-us",
-     "title": "RunPod developer letter",
-     "kind": "company",
-     "publishedDate": null,
-     "accessed": "2026-11-01",
-     "evidence": "The company page discloses more than $120M ARR and more than 1 million developers."
-    },
-    "id": "expanded-runpod-2026-revenue-34",
-    "companyId": "runpod"
    },
    {
     "company": "Human Intelligence",
@@ -52061,6 +54015,898 @@
     },
     "id": "zep-2026-arr-growth-snapshot",
     "companyId": "zep"
+   },
+   {
+    "company": "fal",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-11-03",
+    "datePrecision": "day",
+    "valueUsdM": 1300,
+    "valueText": "Series F of $1.3B at a $16B valuation",
+    "round": "Series F",
+    "valuationUsdM": 16000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+      "title": "fal raises $1.3B at a $16B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-11-03: $1.3B at a $16B valuation, led by Bessemer."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-03",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+     "title": "fal raises $1.3B at a $16B valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-11-03: $1.3B at a $16B valuation, led by Bessemer."
+    },
+    "id": "fal-2026-11-series-f",
+    "companyId": "fal"
+   },
+   {
+    "company": "fal",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-11-03",
+    "datePrecision": "day",
+    "valueUsdM": 16000,
+    "valueText": "Series F disclosed valuation",
+    "round": "Series F",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+      "title": "fal raises $1.3B at a $16B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-11-03: $1.3B at a $16B valuation, led by Bessemer."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-03",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/",
+     "title": "fal raises $1.3B at a $16B valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-11-03: $1.3B at a $16B valuation, led by Bessemer."
+    },
+    "valuationBasis": "Funding-round valuation; pre-money / post-money not inferred where unspecified",
+    "id": "fal-2026-11-series-f-valuation",
+    "companyId": "fal",
+    "derivedFrom": "fal-2026-11-series-f"
+   },
+   {
+    "company": "Fiddler AI",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-11-03",
+    "datePrecision": "day",
+    "closedDate": null,
+    "status": "signed",
+    "buyer": "CrowdStrike",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": null,
+    "valueText": "Undisclosed; media estimate of about $400M",
+    "valueBasis": "undisclosed",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/",
+      "title": "CrowdStrike to Acquire Fiddler",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Definitive agreement signed 2026-11-03, expected to close in fiscal Q4 2027."
+     }
+    ],
+    "sector": "Security, identity and governance",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-03",
+    "quarter": "2026-Q4",
+    "primarySource": {
+     "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/",
+     "title": "CrowdStrike to Acquire Fiddler",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Definitive agreement signed 2026-11-03, expected to close in fiscal Q4 2027."
+    },
+    "id": "fiddler-crowdstrike-2026",
+    "companyId": "fiddler-ai"
+   },
+   {
+    "company": "Mercor",
+    "type": "funding",
+    "kind": "funding_primary_secondary",
+    "date": "2026-11-10",
+    "datePrecision": "day",
+    "valueUsdM": 750,
+    "valueText": "Series D of $750M including employee share sales, at a $20B valuation",
+    "round": "Series D",
+    "valuationUsdM": 20000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "The split between new and existing shares is undisclosed, so the round is left out of equity funding totals.",
+    "sources": [
+     {
+      "url": "https://techstartups.com/2026/11/11/mercor-raises-750m-at-20b-valuation-doubling-its-worth-in-just-over-a-year-with-backing-from-nvidia-salesforce",
+      "title": "Mercor raises $750M at $20B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "$750M at a $20B valuation, including an employee tender; the company did not disclose the share of new capital."
+     }
+    ],
+    "sector": "Training data and RL environments",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-10",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://techstartups.com/2026/11/11/mercor-raises-750m-at-20b-valuation-doubling-its-worth-in-just-over-a-year-with-backing-from-nvidia-salesforce",
+     "title": "Mercor raises $750M at $20B valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "$750M at a $20B valuation, including an employee tender; the company did not disclose the share of new capital."
+    },
+    "id": "mercor-2026-11-series-d",
+    "companyId": "mercor"
+   },
+   {
+    "company": "Mercor",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-11-10",
+    "datePrecision": "day",
+    "valueUsdM": 20000,
+    "valueText": "Series D disclosed valuation",
+    "round": "Series D",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "The split between new and existing shares is undisclosed, so the round is left out of equity funding totals.",
+    "sources": [
+     {
+      "url": "https://techstartups.com/2026/11/11/mercor-raises-750m-at-20b-valuation-doubling-its-worth-in-just-over-a-year-with-backing-from-nvidia-salesforce",
+      "title": "Mercor raises $750M at $20B valuation",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "$750M at a $20B valuation, including an employee tender; the company did not disclose the share of new capital."
+     }
+    ],
+    "sector": "Training data and RL environments",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-10",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://techstartups.com/2026/11/11/mercor-raises-750m-at-20b-valuation-doubling-its-worth-in-just-over-a-year-with-backing-from-nvidia-salesforce",
+     "title": "Mercor raises $750M at $20B valuation",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "$750M at a $20B valuation, including an employee tender; the company did not disclose the share of new capital."
+    },
+    "valuationBasis": "Funding-round valuation; pre-money / post-money not inferred where unspecified",
+    "id": "mercor-2026-11-series-d-valuation",
+    "companyId": "mercor",
+    "derivedFrom": "mercor-2026-11-series-d"
+   },
+   {
+    "company": "LangChain",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-11-13",
+    "datePrecision": "day",
+    "valueUsdM": 300,
+    "valueText": "Series C of $300M at a $3B valuation",
+    "round": "Series C",
+    "valuationUsdM": 3000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.langchain.com/blog/series-c",
+      "title": "LangChain Raises $300M Series C at $3B Valuation",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-11-13: $300M at a $3B valuation, led by CapitalG."
+     }
+    ],
+    "sector": "Agent frameworks and development",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-13",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.langchain.com/blog/series-c",
+     "title": "LangChain Raises $300M Series C at $3B Valuation",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-11-13: $300M at a $3B valuation, led by CapitalG."
+    },
+    "id": "langchain-2026-11-series-c",
+    "companyId": "langchain"
+   },
+   {
+    "company": "LangChain",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-11-13",
+    "datePrecision": "day",
+    "valueUsdM": 3000,
+    "valueText": "Series C disclosed valuation",
+    "round": "Series C",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.langchain.com/blog/series-c",
+      "title": "LangChain Raises $300M Series C at $3B Valuation",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-11-13: $300M at a $3B valuation, led by CapitalG."
+     }
+    ],
+    "sector": "Agent frameworks and development",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-13",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.langchain.com/blog/series-c",
+     "title": "LangChain Raises $300M Series C at $3B Valuation",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-11-13: $300M at a $3B valuation, led by CapitalG."
+    },
+    "valuationBasis": "Funding-round valuation; pre-money / post-money not inferred where unspecified",
+    "id": "langchain-2026-11-series-c-valuation",
+    "companyId": "langchain",
+    "derivedFrom": "langchain-2026-11-series-c"
+   },
+   {
+    "company": "LanceDB",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-11-17",
+    "datePrecision": "day",
+    "valueUsdM": 57.5,
+    "valueText": "Series B $57.5M",
+    "round": "Series B",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "investor_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.bvp.com/news/lancedb-the-data-layer-for-multimodal-ai",
+      "title": "LanceDB: The data layer for multimodal AI",
+      "kind": "investor",
+      "accessed": "2026-12-21",
+      "evidence": "Bessemer and Innovation Endeavors co-led the $57.5M Series B."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-17",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.bvp.com/news/lancedb-the-data-layer-for-multimodal-ai",
+     "title": "LanceDB: The data layer for multimodal AI",
+     "kind": "investor",
+     "accessed": "2026-12-21",
+     "evidence": "Bessemer and Innovation Endeavors co-led the $57.5M Series B."
+    },
+    "id": "lancedb-2026-11-series-b",
+    "companyId": "lancedb"
+   },
+   {
+    "company": "Applied Compute",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-11-18",
+    "datePrecision": "day",
+    "closedDate": null,
+    "status": "signed",
+    "buyer": "Palo Alto Networks",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": 4500,
+    "valueText": "$4.5B in stock, subject to adjustments",
+    "valueBasis": "transaction value",
+    "scope": "company",
+    "sourceBasis": "regulatory",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex992pressrelease_november.htm",
+      "title": "Palo Alto Networks to Acquire Applied Compute (Form 8-K, Exhibit 99.2)",
+      "kind": "regulatory",
+      "accessed": "2026-12-21",
+      "evidence": "Definitive agreement of 2026-11-18: all-stock, $4.5B, expected to close in fiscal Q3 2027."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-18",
+    "quarter": "2026-Q4",
+    "primarySource": {
+     "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex992pressrelease_november.htm",
+     "title": "Palo Alto Networks to Acquire Applied Compute (Form 8-K, Exhibit 99.2)",
+     "kind": "regulatory",
+     "accessed": "2026-12-21",
+     "evidence": "Definitive agreement of 2026-11-18: all-stock, $4.5B, expected to close in fiscal Q3 2027."
+    },
+    "id": "applied-compute-panw-2026",
+    "companyId": "applied-compute"
+   },
+   {
+    "company": "HoneyHive",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-11-19",
+    "datePrecision": "day",
+    "closedDate": null,
+    "status": "signed",
+    "buyer": "Elastic",
+    "buyerType": "data",
+    "valueUsdM": null,
+    "valueText": "Undisclosed",
+    "valueBasis": "undisclosed",
+    "scope": "company",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.honeyhive.ai",
+      "title": "HoneyHive is joining Elastic",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-11-19 that HoneyHive has entered into an agreement to join Elastic."
+     }
+    ],
+    "sector": "Evaluation and observability",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-11-19",
+    "quarter": "2026-Q4",
+    "primarySource": {
+     "url": "https://www.honeyhive.ai",
+     "title": "HoneyHive is joining Elastic",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-11-19 that HoneyHive has entered into an agreement to join Elastic."
+    },
+    "id": "honeyhive-elastic-2026",
+    "companyId": "honeyhive"
+   },
+   {
+    "company": "Applied Compute",
+    "type": "revenue",
+    "kind": "annualized_revenue",
+    "date": "2026-11",
+    "datePrecision": "month",
+    "period": "2026-11",
+    "valueUsdM": 100,
+    "valueText": "Annualized revenue of about $100M",
+    "lowerBound": false,
+    "scope": "company",
+    "status": "observed",
+    "sourceBasis": "media_report",
+    "confidence": "partial",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://thenextweb.com/news/palo-alto-networks-applied-compute-4-5bn-open-weight-ai",
+      "title": "Palo Alto Networks to buy Applied Compute for $4.5bn",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "The report says the company reached $100M in run-rate revenue."
+     }
+    ],
+    "sector": "Compute, training and inference",
+    "countries": [],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": true,
+    "dateOrder": "2026-11-30",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://thenextweb.com/news/palo-alto-networks-applied-compute-4-5bn-open-weight-ai",
+     "title": "Palo Alto Networks to buy Applied Compute for $4.5bn",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "The report says the company reached $100M in run-rate revenue."
+    },
+    "id": "applied-compute-2026-11-run-rate",
+    "companyId": "applied-compute"
+   },
+   {
+    "company": "Helicone",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-12",
+    "datePrecision": "month",
+    "closedDate": null,
+    "status": "completed",
+    "buyer": "Experiential Labs",
+    "buyerType": "model",
+    "valueUsdM": null,
+    "valueText": "Undisclosed",
+    "valueBasis": "undisclosed",
+    "scope": "product",
+    "sourceBasis": "company_disclosed",
+    "confidence": "partial",
+    "note": "Second change of owner, covering the product; exact date and terms are undisclosed, so the month of verification is used.",
+    "sources": [
+     {
+      "url": "https://www.helicone.ai",
+      "title": "Helicone is now part of Experiential Labs",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Website banner: \"Helicone is now part of Experiential Labs\", with details to come."
+     },
+     {
+      "url": "https://dealroom.co/news/179168-experiential-labs-acquires-llm-observability-startup-helicone/",
+      "title": "Experiential Labs acquires LLM observability startup Helicone",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Reports that Experiential Labs took over the Helicone product and infrastructure."
+     }
+    ],
+    "sector": "Model routing and gateways",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-12-01",
+    "quarter": "2026-Q4",
+    "completedBy": null,
+    "primarySource": {
+     "url": "https://www.helicone.ai",
+     "title": "Helicone is now part of Experiential Labs",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Website banner: \"Helicone is now part of Experiential Labs\", with details to come."
+    },
+    "id": "helicone-experiential-2026",
+    "companyId": "helicone"
+   },
+   {
+    "company": "Baseten",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-12-03",
+    "datePrecision": "day",
+    "valueUsdM": 3000,
+    "valueText": "Series G of $3B at a $30B valuation",
+    "round": "Series G",
+    "valuationUsdM": 30000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "title": "Announcing our Series G",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-12-03: $3B Series G at a $30B valuation, led by Sands Capital and Altimeter."
+     },
+     {
+      "url": "https://americanbazaaronline.com/2026/12/04/baseten-raises-3-billion-in-series-g-funding-at-30-billion-valuation-493862/",
+      "title": "Baseten raises $3 billion in Series G",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Raised in two tranches at valuations of $26B and $30B."
+     }
+    ],
+    "valuationBasis": "Higher of two tranches; the lower was priced at $26B",
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-12-03",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+     "title": "Announcing our Series G",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-12-03: $3B Series G at a $30B valuation, led by Sands Capital and Altimeter."
+    },
+    "id": "baseten-2026-12-series-g",
+    "companyId": "baseten"
+   },
+   {
+    "company": "Baseten",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-12-03",
+    "datePrecision": "day",
+    "valueUsdM": 30000,
+    "valueText": "Series G disclosed valuation",
+    "round": "Series G",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "title": "Announcing our Series G",
+      "kind": "company",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-12-03: $3B Series G at a $30B valuation, led by Sands Capital and Altimeter."
+     },
+     {
+      "url": "https://americanbazaaronline.com/2026/12/04/baseten-raises-3-billion-in-series-g-funding-at-30-billion-valuation-493862/",
+      "title": "Baseten raises $3 billion in Series G",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Raised in two tranches at valuations of $26B and $30B."
+     }
+    ],
+    "valuationBasis": "Higher of two tranches; the lower was priced at $26B",
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-12-03",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+     "title": "Announcing our Series G",
+     "kind": "company",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-12-03: $3B Series G at a $30B valuation, led by Sands Capital and Altimeter."
+    },
+    "id": "baseten-2026-12-series-g-valuation",
+    "companyId": "baseten",
+    "derivedFrom": "baseten-2026-12-series-g"
+   },
+   {
+    "company": "Zenity",
+    "type": "acquisition",
+    "kind": "acquisition",
+    "date": "2026-12-03",
+    "datePrecision": "day",
+    "closedDate": null,
+    "status": "signed",
+    "buyer": "F5",
+    "buyerType": "security_finance_compute",
+    "valueUsdM": 700,
+    "valueText": "About $700M plus retention equity",
+    "valueBasis": "transaction value",
+    "scope": "company",
+    "sourceBasis": "regulatory",
+    "confidence": "verified",
+    "note": "Calcalist reported more than $900M, which differs from the company figure.",
+    "sources": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+      "title": "F5 to Acquire Zenity (Form 8-K, Exhibit 99.1)",
+      "kind": "regulatory",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-12-03: about $700M in purchase consideration, subject to adjustments, plus retention equity; expected to close in fiscal Q2 2027 subject to regulatory approvals."
+     },
+     {
+      "url": "https://valueaddvc.com/pulse/f5-zenity-700m-acquisition-ai-agent-security-2026",
+      "title": "F5 to acquire Zenity for $700M",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "About $700M plus retention equity, funded with cash and a term loan of up to $500M."
+     }
+    ],
+    "sector": "Security, identity and governance",
+    "countries": [
+     "United States",
+     "Israel"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-12-03",
+    "quarter": "2026-Q4",
+    "primarySource": {
+     "url": "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm",
+     "title": "F5 to Acquire Zenity (Form 8-K, Exhibit 99.1)",
+     "kind": "regulatory",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-12-03: about $700M in purchase consideration, subject to adjustments, plus retention equity; expected to close in fiscal Q2 2027 subject to regulatory approvals."
+    },
+    "id": "zenity-f5-2026",
+    "companyId": "zenity"
+   },
+   {
+    "company": "Databricks",
+    "type": "funding",
+    "kind": "funding_equity",
+    "date": "2026-12-16",
+    "datePrecision": "day",
+    "valueUsdM": 4000,
+    "valueText": "$4B raised at a $236B valuation",
+    "round": "Growth financing",
+    "valuationUsdM": 236000,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "announced",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+      "title": "Databricks raises $4B following latest revenue growth milestone",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-12-16: $4B at a $236B valuation; ARR above $8B."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": true,
+    "numericRevenue": false,
+    "dateOrder": "2026-12-16",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+     "title": "Databricks raises $4B following latest revenue growth milestone",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-12-16: $4B at a $236B valuation; ARR above $8B."
+    },
+    "id": "databricks-2026-12-financing",
+    "companyId": "databricks"
+   },
+   {
+    "company": "Databricks",
+    "type": "valuation",
+    "kind": "valuation",
+    "date": "2026-12-16",
+    "datePrecision": "day",
+    "valueUsdM": 236000,
+    "valueText": "Growth financing disclosed valuation",
+    "round": "Growth financing",
+    "valuationUsdM": null,
+    "lowerBound": false,
+    "scope": "company",
+    "status": "disclosed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+      "title": "Databricks raises $4B following latest revenue growth milestone",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "Announced 2026-12-16: $4B at a $236B valuation; ARR above $8B."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": false,
+    "dateOrder": "2026-12-16",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+     "title": "Databricks raises $4B following latest revenue growth milestone",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "Announced 2026-12-16: $4B at a $236B valuation; ARR above $8B."
+    },
+    "valuationBasis": "Funding-round valuation; pre-money / post-money not inferred where unspecified",
+    "id": "databricks-2026-12-financing-valuation",
+    "companyId": "databricks",
+    "derivedFrom": "databricks-2026-12-financing"
+   },
+   {
+    "company": "Databricks",
+    "type": "revenue",
+    "kind": "annualized_revenue",
+    "date": "2026-12-16",
+    "datePrecision": "day",
+    "period": "2026-12",
+    "valueUsdM": 8000,
+    "valueText": "Annualized revenue above $8B",
+    "lowerBound": true,
+    "scope": "company",
+    "status": "observed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "verified",
+    "note": "",
+    "sources": [
+     {
+      "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+      "title": "Databricks raises $4B following latest revenue growth milestone",
+      "kind": "media",
+      "accessed": "2026-12-21",
+      "evidence": "The company says annualized recurring revenue exceeds $8B, with quarterly growth above 70% year over year."
+     }
+    ],
+    "sector": "Data platforms and databases",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": true,
+    "dateOrder": "2026-12-16",
+    "quarter": "2026-Q4",
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+     "title": "Databricks raises $4B following latest revenue growth milestone",
+     "kind": "media",
+     "accessed": "2026-12-21",
+     "evidence": "The company says annualized recurring revenue exceeds $8B, with quarterly growth above 70% year over year."
+    },
+    "id": "databricks-2026-12-run-rate",
+    "companyId": "databricks"
+   },
+   {
+    "company": "RunPod",
+    "type": "revenue",
+    "kind": "ARR",
+    "date": "2026",
+    "datePrecision": "year",
+    "publishedDate": null,
+    "period": "2026",
+    "valueUsdM": 120,
+    "valueText": "$120M ARR",
+    "scope": "company",
+    "status": "observed",
+    "sourceBasis": "company_disclosed",
+    "confidence": "partial",
+    "lowerBound": true,
+    "sources": [
+     {
+      "url": "https://www.runpod.io/blog/a-note-to-the-developers-who-built-runpod-with-us",
+      "title": "RunPod developer letter",
+      "kind": "company",
+      "publishedDate": null,
+      "accessed": "2026-11-01",
+      "evidence": "The company page discloses more than $120M ARR and more than 1 million developers."
+     }
+    ],
+    "note": "ARR as termed on the company page; this entry is a 2026 page disclosure; no specific observation month is fabricated.",
+    "sector": "Compute, training and inference",
+    "countries": [
+     "United States"
+    ],
+    "capitalProfile": "software_service",
+    "countableFunding": false,
+    "numericRevenue": true,
+    "dateOrder": "2026-12-21",
+    "quarter": null,
+    "buyerType": null,
+    "primarySource": {
+     "url": "https://www.runpod.io/blog/a-note-to-the-developers-who-built-runpod-with-us",
+     "title": "RunPod developer letter",
+     "kind": "company",
+     "publishedDate": null,
+     "accessed": "2026-11-01",
+     "evidence": "The company page discloses more than $120M ARR and more than 1 million developers."
+    },
+    "id": "expanded-runpod-2026-revenue-34",
+    "companyId": "runpod"
    }
   ],
   "externalCompanies": [
@@ -52219,6 +55065,140 @@
     "entity": "Entity added from a transaction",
     "status": "Unknown",
     "product": "",
+    "problem": "",
+    "website": "",
+    "sources": [],
+    "external": true
+   },
+   {
+    "id": "world-labs",
+    "name": "World Labs",
+    "company": "World Labs",
+    "countries": [
+     "United States"
+    ],
+    "location": "",
+    "geoConfidence": "unresolved",
+    "geoSources": [],
+    "sector": "Training data and RL environments",
+    "primaryId": "feedback",
+    "primaryName": "Training data and feedback",
+    "secondaryId": "simulation",
+    "secondaryName": "Simulation and physical AI data",
+    "core": false,
+    "entity": "Entity added from a transaction",
+    "status": "Unknown",
+    "product": "Spatial intelligence company building frontier world models that perceive, generate, reason and interact with the 3D world.",
+    "problem": "",
+    "website": "https://worldlabs.ai",
+    "sources": [],
+    "external": true
+   },
+   {
+    "id": "voltage-park",
+    "name": "Voltage Park",
+    "company": "Voltage Park",
+    "countries": [],
+    "location": "",
+    "geoConfidence": "unresolved",
+    "geoSources": [],
+    "sector": "Compute, training and inference",
+    "primaryId": "compute",
+    "primaryName": "Compute and model serving",
+    "secondaryId": "cloud",
+    "secondaryName": "GPU clouds and compute scheduling",
+    "core": false,
+    "entity": "Entity added from a transaction",
+    "status": "Unknown",
+    "product": "GPU cloud infrastructure",
+    "problem": "",
+    "website": "",
+    "sources": [],
+    "external": true
+   },
+   {
+    "id": "traceloop",
+    "name": "Traceloop",
+    "company": "Traceloop",
+    "countries": [],
+    "location": "",
+    "geoConfidence": "unresolved",
+    "geoSources": [],
+    "sector": "Evaluation and observability",
+    "primaryId": "control",
+    "primaryName": "Quality, security and control",
+    "secondaryId": "evaluation",
+    "secondaryName": "Evals, observability and regression",
+    "core": false,
+    "entity": "Entity added from a transaction",
+    "status": "Unknown",
+    "product": "LLM observability built on OpenTelemetry",
+    "problem": "",
+    "website": "",
+    "sources": [],
+    "external": true
+   },
+   {
+    "id": "promptfoo",
+    "name": "Promptfoo",
+    "company": "Promptfoo",
+    "countries": [],
+    "location": "",
+    "geoConfidence": "unresolved",
+    "geoSources": [],
+    "sector": "Evaluation and observability",
+    "primaryId": "control",
+    "primaryName": "Quality, security and control",
+    "secondaryId": "evaluation",
+    "secondaryName": "Evals, observability and regression",
+    "core": false,
+    "entity": "Entity added from a transaction",
+    "status": "Unknown",
+    "product": "Security testing and evaluation for AI applications",
+    "problem": "",
+    "website": "",
+    "sources": [],
+    "external": true
+   },
+   {
+    "id": "metronome",
+    "name": "Metronome",
+    "company": "Metronome",
+    "countries": [],
+    "location": "",
+    "geoConfidence": "unresolved",
+    "geoSources": [],
+    "sector": "Payments and commerce infrastructure",
+    "primaryId": "interfaces",
+    "primaryName": "Interaction and transaction infrastructure",
+    "secondaryId": "payments",
+    "secondaryName": "Agent payments and commerce",
+    "core": false,
+    "entity": "Entity added from a transaction",
+    "status": "Unknown",
+    "product": "Usage-based billing infrastructure",
+    "problem": "",
+    "website": "",
+    "sources": [],
+    "external": true
+   },
+   {
+    "id": "statsig",
+    "name": "Statsig",
+    "company": "Statsig",
+    "countries": [],
+    "location": "",
+    "geoConfidence": "unresolved",
+    "geoSources": [],
+    "sector": "Unclassified candidates",
+    "primaryId": "control",
+    "primaryName": "Quality, security and control",
+    "secondaryId": "evaluation",
+    "secondaryName": "Evals, observability and regression",
+    "core": false,
+    "entity": "Entity added from a transaction",
+    "status": "Unknown",
+    "product": "Experimentation / feature flags",
     "problem": "",
     "website": "",
     "sources": [],
@@ -52775,28 +55755,6 @@
     "external": true
    },
    {
-    "id": "statsig",
-    "name": "Statsig",
-    "company": "Statsig",
-    "countries": [],
-    "location": "",
-    "geoConfidence": "unresolved",
-    "geoSources": [],
-    "sector": "Unclassified candidates",
-    "primaryId": "control",
-    "primaryName": "Quality, security and control",
-    "secondaryId": "evaluation",
-    "secondaryName": "Evals, observability and regression",
-    "core": false,
-    "entity": "Entity added from a transaction",
-    "status": "Unknown",
-    "product": "Experimentation / feature flags",
-    "problem": "",
-    "website": "",
-    "sources": [],
-    "external": true
-   },
-   {
     "id": "humanloop",
     "name": "Humanloop",
     "company": "Humanloop",
@@ -52886,17 +55844,17 @@
    }
   ],
   "summary": {
-   "events": 720,
-   "fundingEvents": 450,
-   "countableEquityEvents": 172,
-   "revenueObservations": 101,
-   "strictArrObservations": 31,
-   "acquisitions": 62,
-   "knownDealValues": 23,
-   "valuationObservations": 101,
-   "publicRevenueCompanies": 35,
-   "companies": 313,
-   "financialCompanies": 266,
+   "events": 778,
+   "fundingEvents": 473,
+   "countableEquityEvents": 192,
+   "revenueObservations": 104,
+   "strictArrObservations": 32,
+   "acquisitions": 81,
+   "knownDealValues": 31,
+   "valuationObservations": 114,
+   "publicRevenueCompanies": 37,
+   "companies": 320,
+   "financialCompanies": 268,
    "catalogueFundingCompanies": 237,
    "sectors": 17
   }

@@ -2,7 +2,7 @@
 
 **Live:** https://clarajzt.github.io/ai-infra-landscape/
 
-An interactive map of the AI infrastructure stack: 638 companies and products across 8 layers and 24 segments, with 720 sourced observations of funding, revenue, valuation and M&A. Data as of 2026-11-01.
+An interactive map of the AI infrastructure stack: 643 companies and products across 8 layers and 24 segments, with 778 sourced observations of funding, revenue, valuation and M&A. Data as of 2026-12-21.
 
 It is built to show where capital, revenue and consolidation are moving in each part of the stack, with every figure traceable to a public source.
 
